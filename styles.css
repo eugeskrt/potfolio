@@ -974,3 +974,11 @@ html.hl-drawing a, html.hl-drawing button, html.hl-drawing .work-card, html.hl-d
   .skills-wrap .sk-title { display: block !important; font-size: 20px; }
   .skills-wrap .skills { padding-top: 64px; }
 }
+
+/* ---------- Casos 03 y 04: enlace al caso completo en Behance ---------- */
+.bh-cta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 24px; margin: clamp(8px, 2vw, 24px) 0 16px; padding: 20px clamp(20px, 3vw, 32px); border: 1px dashed var(--line); border-radius: 22px; background: var(--card); color: var(--ink-2); text-decoration: none; font-family: var(--f); font-size: 16px; }
+.bh-cta .bh-btn { display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 999px; background: var(--ink); color: var(--bg); font-size: 15px; font-weight: 600; transition: transform .25s ease; }
+.bh-cta:hover .bh-btn, .bh-cta:focus-visible .bh-btn { transform: translateY(-2px); }
+.cc .numbers .l { overflow-wrap: anywhere; }
+.cc .dec-fig.dec-phone { max-width: 270px; }
+.cc .dec-fig.dec-phone.wide { max-width: 340px; }

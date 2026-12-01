@@ -9,7 +9,7 @@
   window.scrollTo(0, 0);
   window.addEventListener('load', function () { if (!location.hash) window.scrollTo(0, 0); });
 
-  /* ---------- Router (#caso-review, #caso-lealtad, o la home) ---------- */
+  /* ---------- Router (#caso-review, #caso-lealtad, #caso-unid, #caso-empresas, o la home) ---------- */
   var views = Array.prototype.slice.call(document.querySelectorAll('.view'));
   var current = null;
   function route() {
