@@ -982,3 +982,11 @@ html.hl-drawing a, html.hl-drawing button, html.hl-drawing .work-card, html.hl-d
 .cc .numbers .l { overflow-wrap: anywhere; }
 .cc .dec-fig.dec-phone { max-width: 270px; }
 .cc .dec-fig.dec-phone.wide { max-width: 340px; }
+
+/* ---------- Descargar CV ---------- */
+.nav-cv { display: inline-flex; align-items: center; gap: 8px; padding: 8px 15px 8px 12px; border-radius: 999px; border: 1px solid var(--ink); background: transparent; color: var(--ink); font-family: var(--f-mono); font-size: 13.5px; text-decoration: none; transition: background .2s, color .2s; }
+.nav-cv svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.nav-cv:hover { background: var(--ink); color: var(--bg); }
+@media (max-width: 760px) { .nav-cv span { display: none; } .nav-cv { padding: 8px; } }
+.contact-line > a.cv-dl { background: transparent; color: var(--ink); border: 1px solid var(--ink); }
+.menu-foot a + a { margin-left: 14px; }
