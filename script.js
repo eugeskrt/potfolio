@@ -134,6 +134,8 @@
   function sizeInk() {
     if (!ctx) return;
     // El resaltador cubre toda la página, no solo el hero
+    // Se achica antes de medir: si no, el lienzo de una página larga (un caso) estira la home
+    ink.style.height = '0px';
     var w = document.documentElement.clientWidth, h = document.documentElement.scrollHeight;
     var dpr = Math.min(2, window.devicePixelRatio || 1, 16000 / h);
     ink.style.width = w + 'px'; ink.style.height = h + 'px';
@@ -147,6 +149,12 @@
   function clearInk() { if (ctx) ctx.clearRect(0, 0, ink.width, ink.height); }
   if (ctx) {
     sizeInk(); window.addEventListener('resize', sizeInk);
+    // Si el contenido cambia de alto (imágenes, vistas), el lienzo acompaña
+    var main = document.querySelector('main'), inkRaf = 0, lastH = 0;
+    if (main && 'ResizeObserver' in window) new ResizeObserver(function () {
+      var mh = main.offsetHeight; if (mh === lastH) return; lastH = mh;
+      cancelAnimationFrame(inkRaf); inkRaf = requestAnimationFrame(sizeInk);
+    }).observe(main);
     var drawing = false, lx = 0, ly = 0;
     // El lienzo no captura el mouse: se dibuja desde el documento, salvo sobre cards, botones y links
     document.addEventListener('pointerdown', function (e) {
