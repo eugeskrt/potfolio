@@ -492,9 +492,12 @@
     'contact.title': 'Let’s talk!', 'contact.lead': 'If you think I could be a good fit for your team or you want to shape your project, write to me.',
     'contact.mail': 'Email', 'contact.copy': 'Copy', 'more.title': 'Other work', 'more.cta': 'Read the case on Behance', 'foot.made': 'I vibe coded this portfolio with Claude'
   };
+  if (window.I18N_EN) Object.keys(window.I18N_EN).forEach(function (k) { EN[k] = window.I18N_EN[k]; });
   var ES = {};
   document.querySelectorAll('[data-i18n]').forEach(function (el) { ES[el.dataset.i18n] = el.textContent; });
   document.querySelectorAll('[data-i18n-html]').forEach(function (el) { ES[el.dataset.i18nHtml] = el.innerHTML; });
+  document.querySelectorAll('[data-i18n-alt]').forEach(function (el) { ES[el.dataset.i18nAlt] = el.getAttribute('alt'); });
+  document.querySelectorAll('[data-i18n-aria]').forEach(function (el) { ES[el.dataset.i18nAria] = el.getAttribute('aria-label'); });
   var lang = 'es';
   var SAY = {
     es: { hi: '¡Qué lindo encontrarte por acá!', btnTidy: 'Ordenar', btnMess: 'Desordenar', tidy: 'Listo, ordenado. Por un rato.', mess: 'Con un poco de lío es mejor.', draw: 'Dale, dibujá lo que quieras.', drawOff: 'Guardo el lápiz.', mate: '¿Un mate mientras leés? Está recién cebado.', no: 'Bueno, igual te los dejo más abajo.' },
@@ -506,6 +509,10 @@
     var dict = l === 'en' ? EN : ES;
     document.querySelectorAll('[data-i18n]').forEach(function (el) { var v = dict[el.dataset.i18n]; if (v != null) el.textContent = v; });
     document.querySelectorAll('[data-i18n-html]').forEach(function (el) { var v = dict[el.dataset.i18nHtml]; if (v != null) el.innerHTML = v; });
+    document.querySelectorAll('[data-i18n-alt]').forEach(function (el) { var v = dict[el.dataset.i18nAlt]; if (v != null) el.setAttribute('alt', v); });
+    document.querySelectorAll('[data-i18n-aria]').forEach(function (el) { var v = dict[el.dataset.i18nAria]; if (v != null) el.setAttribute('aria-label', v); });
+    var cur = document.querySelector('.view:not([hidden]) h1');
+    document.title = cur ? cur.textContent + ' · María Eugenia Skrt' : 'María Eugenia Skrt';
     document.querySelectorAll('[data-lang]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === l)); });
     root.lang = l;
     document.querySelectorAll('.tool').forEach(function (b) { var t = b.getAttribute('data-tip-' + l); if (t) b.setAttribute('aria-label', t); });
@@ -514,9 +521,11 @@
     try { localStorage.setItem('lang', l); } catch (e) {}
   }
   document.querySelectorAll('[data-lang]').forEach(function (b) { b.addEventListener('click', function () { setLang(b.dataset.lang); }); });
-  // Solo español por ahora (2026-12-01): no se restaura el inglés guardado
-  try { localStorage.removeItem('lang'); } catch (e) {}
-  root.lang = lang;
+  // Idioma inicial: ?lang=en en la URL, si no el último elegido; por defecto español
+  var startLang = null;
+  try { var q = new URLSearchParams(location.search).get('lang'); if (q === 'en' || q === 'es') startLang = q; } catch (e) {}
+  if (!startLang) { try { startLang = localStorage.getItem('lang'); } catch (e) {} }
+  if (startLang === 'en') setLang('en'); else root.lang = lang;
 
   route();
 })();

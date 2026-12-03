@@ -30,37 +30,35 @@
 <link rel="stylesheet" href="styles.css">
 
 <header class="topbar" id="topbar">
-  <a class="brand" href="#inicio">María Eugenia Skrt</a>
+  <a data-i18n-html="topbar.01" class="brand" href="#inicio">María Eugenia Skrt</a>
   <nav class="navlinks" aria-label="Principal">
     <a href="#proyectos" data-i18n="nav.work">Proyectos</a>
     <a href="#sobre-mi" data-i18n="nav.about">Sobre mí</a>
     <a href="#contacto" data-i18n="nav.contact">Contacto</a>
   </nav>
   <div class="nav-right">
-    <!-- Selector ES/EN oculto por pedido de Eugenia (2026-12-01): portfolio solo en español por ahora. Las traducciones siguen en script.js.
-    <div class="lang" role="group" aria-label="Idioma">
+    <div class="lang" role="group" aria-label="Idioma" data-i18n-aria="aria.lang">
       <button type="button" data-lang="es" aria-pressed="true">ES</button><span>/</span><button type="button" data-lang="en" aria-pressed="false">EN</button>
     </div>
-    -->
-    <a class="nav-cv" href="cv/CV-Maria-Eugenia-Skrt-UX-Content-Designer-ES.pdf" download aria-label="Descargar CV en PDF"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg><span>Descargar CV</span></a>
-    <a class="nav-in" href="https://www.linkedin.com/in/maria-eugenia-skrt/" target="_blank" rel="noopener" aria-label="LinkedIn (se abre en otra pestaña)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 10.5V16M8 7.6v.1M11.5 16v-5.5M11.5 13c0-1.6 1-2.6 2.3-2.6s2.2.9 2.2 2.6V16"/></svg><span>LinkedIn</span><span class="nav-in-arrow" aria-hidden="true">↗</span></a>
+    <a class="nav-cv" href="cv/CV-Maria-Eugenia-Skrt-UX-Content-Designer-ES.pdf" download aria-label="Descargar CV en PDF" data-i18n-aria="aria.cv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg><span data-i18n-html="topbar.02">Descargar CV</span></a>
+    <a class="nav-in" href="https://www.linkedin.com/in/maria-eugenia-skrt/" target="_blank" rel="noopener" aria-label="LinkedIn (se abre en otra pestaña)" data-i18n-aria="aria.in"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 10.5V16M8 7.6v.1M11.5 16v-5.5M11.5 13c0-1.6 1-2.6 2.3-2.6s2.2.9 2.2 2.6V16"/></svg><span data-i18n-html="topbar.03">LinkedIn</span><span class="nav-in-arrow" aria-hidden="true">↗</span></a>
     <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="menu" data-i18n="nav.menu">Menú</button>
   </div>
 </header>
 
-<nav class="menu" id="menu" aria-label="Menú" hidden>
+<nav class="menu" id="menu" aria-label="Menú" data-i18n-aria="aria.menu" hidden>
   <ol>
     <li><a href="#proyectos"><span class="idx">01</span><span data-i18n="nav.work">Proyectos</span></a></li>
     <li><a href="#sobre-mi"><span class="idx">02</span><span data-i18n="nav.about">Sobre mí</span></a></li>
     <li><a href="#contacto"><span class="idx">03</span><span data-i18n="nav.contact">Contacto</span></a></li>
   </ol>
-  <div class="menu-foot"><a href="https://www.linkedin.com/in/maria-eugenia-skrt/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="cv/CV-Maria-Eugenia-Skrt-UX-Content-Designer-ES.pdf" download>Descargar CV ↓</a><span>eugeskrt@gmail.com</span></div>
+  <div class="menu-foot"><a data-i18n-html="menu.01" href="https://www.linkedin.com/in/maria-eugenia-skrt/" target="_blank" rel="noopener">LinkedIn ↗</a><a data-i18n-html="menu.02" href="cv/CV-Maria-Eugenia-Skrt-UX-Content-Designer-ES.pdf" download>Descargar CV ↓</a><span data-i18n-html="menu.03">eugeskrt@gmail.com</span></div>
 </nav>
 
 <!-- Cursores tipo Figma -->
 <div class="hl-hand" id="hl-hand" aria-hidden="true"><img src="img/resaltador-abierto.webp" alt="" width="73" height="332"></div>
 <div class="fcursor me" id="cur-me" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M1 1l5.2 13.4 2-5.6 5.6-2z"/></svg><span data-i18n="cur.me">vos</span></div>
-<div class="fcursor euge" id="cur-euge" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M1 1l5.2 13.4 2-5.6 5.6-2z"/></svg><span>Euge</span><em class="say" id="euge-say"></em></div>
+<div class="fcursor euge" id="cur-euge" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M1 1l5.2 13.4 2-5.6 5.6-2z"/></svg><span data-i18n-html="misc.01">Euge</span><em class="say" id="euge-say"></em></div>
 
 <main>
 <!-- ======================= HOME ======================= -->
@@ -73,7 +71,7 @@
       <!-- Objetos del escritorio de Euge (fotos propias, sin fondo) -->
       <img class="item obj paper" src="img/cuaderno.webp" alt="" draggable="false" style="--x:25%;--y:16%;--w:50%;--r:-11deg" data-t="6%,61%,0deg,21%" width="1500" height="1056">
       <img class="item obj hl-pen" id="hl-pen" src="img/resaltador-violeta.webp" alt="" title="Usame para resaltar" draggable="false" style="--x:15%;--y:56%;--w:84px;--r:18deg" data-t="29.5%,70%,0deg,46px" width="231" height="402">
-      <img class="hl-cap" id="hl-cap" src="img/resaltador-tapa.webp" alt="Tapa del resaltador" title="Tapalo para dejar de resaltar" role="button" tabindex="-1" draggable="false" width="120" height="144" hidden>
+      <img data-i18n-alt="alt.home.01" class="hl-cap" id="hl-cap" src="img/resaltador-tapa.webp" alt="Tapa del resaltador" title="Tapalo para dejar de resaltar" role="button" tabindex="-1" draggable="false" width="120" height="144" hidden>
       <img class="item obj" src="img/auriculares.webp" alt="" draggable="false" style="--x:4%;--y:13%;--w:190px;--r:-12deg" data-t="4%,31%,0deg,140px" width="465" height="530">
       <img class="item obj" src="img/teclado.webp" alt="" draggable="false" style="--x:-3%;--y:73%;--w:300px;--r:8deg" data-t="calc(50% - 170px),75%,-0.9deg,340px" width="719" height="321">
       <img class="item obj" src="img/birome.webp" alt="" draggable="false" style="--x:67%;--y:11%;--w:20px;--r:-18deg" data-t="23%,62%,0deg,13px" width="36" height="404">
@@ -94,7 +92,7 @@
       </div>
 
       <div class="item widget counter" style="--x:78%;--y:33%;--r:2deg" data-t="78%,10%,0deg">
-        <div class="cc-chip"><b id="cc-num">0</b> <span id="cc-unit">caracteres</span></div>
+        <div class="cc-chip"><b id="cc-num">0</b> <span data-i18n-html="home.01" id="cc-unit">caracteres</span></div>
       </div>
       <div class="item widget todo" style="--x:73%;--y:50%;--r:-4deg" data-t="78%,20%,0deg">
         <strong data-i18n="hero.todo">Pendientes</strong>
@@ -112,7 +110,7 @@
       <div class="hero-text">
         <span class="hero-name" data-i18n="hero.name">¡Hola! Soy Euge</span>
         <h1 data-i18n="hero.title">Conecto ideas, personas y palabras para diseñar productos que suman</h1>
-        <span class="hero-role">UX Content Designer</span>
+        <span data-i18n-html="home.02" class="hero-role">UX Content Designer</span>
         <div class="tools">
           <button type="button" class="btn-sec" id="tool-broom" data-i18n="hero.tidy">Ordenar escritorio</button>
         </div>
@@ -130,10 +128,10 @@
         <a class="work-card" href="#caso-review">
           <span class="work-vis work-shot ic-a" aria-hidden="true"><img src="img/card-review.webp" alt="" width="680" height="440" loading="lazy"></span>
           <span class="work-body">
-            <span class="work-eyebrow">ueno bank · 2024</span>
+            <span data-i18n-html="home.03" class="work-eyebrow">ueno bank · 2024</span>
             <span class="work-title" data-i18n="work.t1">De datos financieros a historias de valor</span>
             <span class="work-desc" data-i18n="work.d1">Convertimos un año de movimientos en una historia personal y los ahorros programados crecieron un 400%.</span>
-            <span class="work-chips"><span>Growth</span><span>Storytelling</span><span data-i18n="chip.tone">Voz y tono</span></span>
+            <span class="work-chips"><span data-i18n-html="home.04">Growth</span><span data-i18n-html="home.05">Storytelling</span><span data-i18n="chip.tone">Voz y tono</span></span>
             <span class="work-cta" data-i18n="cta.case">Leer caso →</span>
           </span>
           <span class="work-go" aria-hidden="true">↗</span>
@@ -141,7 +139,7 @@
         <a class="work-card" href="#caso-empresas">
           <span class="work-vis work-shot work-art" aria-hidden="true" style="background:#dcefe4"><svg viewBox="0 0 340 220" preserveAspectRatio="xMidYMid slice"><rect x="52" y="34" width="236" height="152" rx="14" fill="#fff" stroke="#cfe3d7"/><rect x="52" y="34" width="62" height="152" rx="14" fill="#f3f8f5"/><rect x="66" y="54" width="34" height="8" rx="4" fill="#1f1f2e"/><rect x="66" y="74" width="30" height="6" rx="3" fill="#cfe3d7"/><rect x="66" y="88" width="30" height="6" rx="3" fill="#cfe3d7"/><rect x="66" y="102" width="30" height="6" rx="3" fill="#cfe3d7"/><rect x="130" y="54" width="70" height="10" rx="5" fill="#1f1f2e"/><rect x="130" y="76" width="66" height="40" rx="8" fill="#eef6f1"/><rect x="204" y="76" width="66" height="40" rx="8" fill="#eef6f1"/><rect x="142" y="92" width="34" height="8" rx="4" fill="#2bb673"/><rect x="216" y="92" width="40" height="8" rx="4" fill="#3a46c9"/><rect x="130" y="150" width="14" height="22" rx="3" fill="#cfe3d7"/><rect x="150" y="140" width="14" height="32" rx="3" fill="#cfe3d7"/><rect x="170" y="130" width="14" height="42" rx="3" fill="#2bb673"/><rect x="190" y="144" width="14" height="28" rx="3" fill="#cfe3d7"/><rect x="226" y="132" width="44" height="40" rx="8" fill="#1f1f2e"/></svg></span>
           <span class="work-body">
-            <span class="work-eyebrow">ueno empresas · 2025</span>
+            <span data-i18n-html="home.06" class="work-eyebrow">ueno empresas · 2025</span>
             <span class="work-title" data-i18n="work.t4">Potenciar el acceso a la banca empresas</span>
             <span class="work-desc" data-i18n="work.d4">Rediseñamos el flujo de solicitud de cuenta empresas y las caídas bajaron un 91,9%.</span>
             <span class="work-chips"><span data-i18n="chip.b2b">Producto B2B</span><span data-i18n="chip.usab">Pruebas de usabilidad</span></span>
@@ -152,10 +150,10 @@
         <a class="work-card" href="#caso-lealtad">
           <span class="work-vis work-shot ic-b" aria-hidden="true"><img src="img/card-lealtad.webp" alt="" width="680" height="440" loading="lazy"></span>
           <span class="work-body">
-            <span class="work-eyebrow">ueno+ · 2025</span>
+            <span data-i18n-html="home.07" class="work-eyebrow">ueno+ · 2025</span>
             <span class="work-title" data-i18n="work.t2">Programa de lealtad: diseñando confianza</span>
             <span class="work-desc" data-i18n="work.d2">Cómo les contamos a 200.000 personas que tendrán menos beneficios sin romper el vínculo.</span>
-            <span class="work-chips"><span>Content strategy</span><span data-i18n="chip.tests">Entrevistas moderadas con usuarios</span></span>
+            <span class="work-chips"><span data-i18n-html="home.08">Content strategy</span><span data-i18n="chip.tests">Entrevistas moderadas con usuarios</span></span>
             <span class="work-cta" data-i18n="cta.case">Leer caso →</span>
           </span>
           <span class="work-go" aria-hidden="true">↗</span>
@@ -163,10 +161,10 @@
         <a class="work-card" href="#caso-unid">
           <span class="work-vis work-shot work-art" aria-hidden="true" style="background:#e2ecf6"><svg viewBox="0 0 340 220" preserveAspectRatio="xMidYMid slice"><rect x="105" y="26" width="130" height="178" rx="16" fill="#fff" stroke="#d3dcea"/><circle cx="170" cy="70" r="20" fill="#3a46c9"/><circle cx="170" cy="65" r="7" fill="none" stroke="#fff" stroke-width="3"/><path d="M170 72v10M170 78h5" stroke="#fff" stroke-width="3" stroke-linecap="round"/><rect x="122" y="104" width="96" height="14" rx="7" fill="#eef2f8"/><rect x="122" y="126" width="96" height="14" rx="7" fill="#eef2f8"/><rect x="122" y="156" width="96" height="22" rx="11" fill="#1f1f2e"/><text x="170" y="171" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#fff">unid</text><rect x="38" y="60" width="54" height="34" rx="8" fill="#fff" opacity=".7"/><rect x="250" y="126" width="54" height="34" rx="8" fill="#fff" opacity=".7"/></svg></span>
           <span class="work-body">
-            <span class="work-eyebrow">Grupo Vázquez · 2026</span>
+            <span data-i18n-html="home.09" class="work-eyebrow">Grupo Vázquez · 2026</span>
             <span class="work-title" data-i18n="work.t3">Una puerta, diferentes industrias</span>
             <span class="work-desc" data-i18n="work.d3">Diseñamos una solución única de registro y autenticación que llegó hasta los shows de Shakira en Asunción.</span>
-            <span class="work-chips"><span>Content strategy</span><span data-i18n="chip.journey">Journey de comunicaciones</span></span>
+            <span class="work-chips"><span data-i18n-html="home.10">Content strategy</span><span data-i18n="chip.journey">Journey de comunicaciones</span></span>
             <span class="work-cta" data-i18n="cta.case">Leer caso →</span>
           </span>
           <span class="work-go" aria-hidden="true">↗</span>
@@ -185,20 +183,20 @@
           <p data-i18n="about.p2">Combino pensamiento sistémico y creatividad para conectar estrategia, investigación y contenido. Me interesa entender los problemas desde distintas perspectivas, encontrar oportunidades de diseño y construir experiencias que sean claras, útiles y significativas.</p>
         </div>
         <div class="skills-wrap">
-        <p class="sk-title" hidden>Qué puedo aportar a la mesa</p>
-        <div class="sk-help"><p data-i18n-html="about.game"><strong>Cómo jugar:</strong> agarrá una skill y usala de paleta para llevar la pelotita hasta el círculo.</p><p class="sk-win" role="status" hidden><span><strong>¡Buena puntería!</strong></span></p></div><button type="button" class="sk-again" hidden>Jugar de nuevo <span aria-hidden="true">↻</span></button>
+        <p data-i18n-html="home.11" class="sk-title" hidden>Qué puedo aportar a la mesa</p>
+        <div class="sk-help"><p data-i18n-html="about.game"><strong>Cómo jugar:</strong> agarrá una skill y usala de paleta para llevar la pelotita hasta el círculo.</p><p class="sk-win" role="status" hidden><span><strong data-i18n-html="home.12">¡Buena puntería!</strong></span></p></div><button data-i18n-html="home.13" type="button" class="sk-again" hidden>Jugar de nuevo <span aria-hidden="true">↻</span></button>
         <span class="sk-goal" aria-hidden="true"></span>
         <span class="sk-ball" aria-hidden="true"></span>
         <ul class="skills" aria-label="Habilidades" data-chips>
-          <li class="skill" style="--c:#ffd23f"><span class="sk-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1"/></svg></span><span class="sk-t">Content strategy</span></li>
-          <li class="skill" style="--c:#b9a4ff"><span class="sk-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg></span><span class="sk-t">UX research</span></li>
-          <li class="skill" style="--c:#4cc9f0"><span class="sk-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="9" y="3.5" width="6" height="4.5" rx="1"/><rect x="3" y="16" width="6" height="4.5" rx="1"/><rect x="15" y="16" width="6" height="4.5" rx="1"/><path d="M12 8v4M6 16v-4h12v4"/></svg></span><span class="sk-t">Information architecture</span></li>
-          <li class="skill" style="--c:#ff9f5a"><span class="sk-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10v4h3l7 4V6L7 10H4Z"/><path d="M17.5 9.5a3.5 3.5 0 0 1 0 5M19.5 7a7 7 0 0 1 0 10"/></svg></span><span class="sk-t">Brand voice &amp; tone</span></li>
-          <li class="skill" style="--c:#ff8fc7"><span class="sk-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5Z"/><path d="M12 6.5v13"/></svg></span><span class="sk-t">Storytelling</span></li>
-          <li class="skill" style="--c:#b9a4ff"><span class="sk-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="2"/><path d="M3.5 9h17M9 9v10.5"/></svg></span><span class="sk-t">UI design</span></li>
-          <li class="skill" style="--c:#4cc9f0"><span class="sk-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 3.5h3v5.5H9a2.75 2.75 0 0 1 0-5.5Z"/><path d="M12 3.5h3a2.75 2.75 0 0 1 0 5.5h-3Z"/><path d="M9 9h3v5.5H9A2.75 2.75 0 0 1 9 9Z"/><circle cx="15" cy="11.75" r="2.75"/><path d="M9 14.5h3v3a2.75 2.75 0 1 1-3-3Z"/></svg></span><span class="sk-t">Figma</span></li>
-          <li class="skill" style="--c:#ff9f5a"><span class="sk-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="m15.5 8.5-2 5-5 2 2-5 5-2Z"/></svg></span><span class="sk-t">Product strategy</span></li>
-          <li class="skill" style="--c:#7bd389"><span class="sk-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20h16"/><path d="M7 16v-4M12 16V7M17 16v-7"/></svg></span><span class="sk-t">Data-Driven Design</span></li>
+          <li class="skill" style="--c:#ffd23f"><span class="sk-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1"/></svg></span><span data-i18n-html="home.14" class="sk-t">Content strategy</span></li>
+          <li class="skill" style="--c:#b9a4ff"><span class="sk-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg></span><span data-i18n-html="home.15" class="sk-t">UX research</span></li>
+          <li class="skill" style="--c:#4cc9f0"><span class="sk-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="9" y="3.5" width="6" height="4.5" rx="1"/><rect x="3" y="16" width="6" height="4.5" rx="1"/><rect x="15" y="16" width="6" height="4.5" rx="1"/><path d="M12 8v4M6 16v-4h12v4"/></svg></span><span data-i18n-html="home.16" class="sk-t">Information architecture</span></li>
+          <li class="skill" style="--c:#ff9f5a"><span class="sk-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10v4h3l7 4V6L7 10H4Z"/><path d="M17.5 9.5a3.5 3.5 0 0 1 0 5M19.5 7a7 7 0 0 1 0 10"/></svg></span><span data-i18n-html="home.17" class="sk-t">Brand voice &amp; tone</span></li>
+          <li class="skill" style="--c:#ff8fc7"><span class="sk-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5Z"/><path d="M12 6.5v13"/></svg></span><span data-i18n-html="home.18" class="sk-t">Storytelling</span></li>
+          <li class="skill" style="--c:#b9a4ff"><span class="sk-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="2"/><path d="M3.5 9h17M9 9v10.5"/></svg></span><span data-i18n-html="home.19" class="sk-t">UI design</span></li>
+          <li class="skill" style="--c:#4cc9f0"><span class="sk-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 3.5h3v5.5H9a2.75 2.75 0 0 1 0-5.5Z"/><path d="M12 3.5h3a2.75 2.75 0 0 1 0 5.5h-3Z"/><path d="M9 9h3v5.5H9A2.75 2.75 0 0 1 9 9Z"/><circle cx="15" cy="11.75" r="2.75"/><path d="M9 14.5h3v3a2.75 2.75 0 1 1-3-3Z"/></svg></span><span data-i18n-html="home.20" class="sk-t">Figma</span></li>
+          <li class="skill" style="--c:#ff9f5a"><span class="sk-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="m15.5 8.5-2 5-5 2 2-5 5-2Z"/></svg></span><span data-i18n-html="home.21" class="sk-t">Product strategy</span></li>
+          <li class="skill" style="--c:#7bd389"><span class="sk-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20h16"/><path d="M7 16v-4M12 16V7M17 16v-7"/></svg></span><span data-i18n-html="home.22" class="sk-t">Data-Driven Design</span></li>
         </ul>
         </div>
       </div>
@@ -206,21 +204,21 @@
       <div class="cv">
         <h3 data-i18n="cv.exp">Experiencia</h3>
         <ul class="cv-list cv-exp">
-          <li><span class="yr">2024 — 2026</span><span class="cv-logos"><img src="img/logo-itti.webp" alt="ITTI" width="128" height="128" loading="lazy"></span><div><span class="role">UX Content Designer Sr.</span> <span class="org">· ITTI / ueno bank / Grupo Vázquez</span><p class="desc" data-i18n="cv.e1">Estrategia de contenido y arquitectura de información para la tribu de Growth B2B y B2C. Discovery, investigación y definición de soluciones junto a equipos multidisciplinarios. Diseño de lineamientos y sistemas de contenido escalables para distintas empresas del grupo.</p></div></li>
-          <li><span class="yr">2023 — 2024</span><span class="cv-logos"><img src="img/logo-personal-flow.webp" alt="Personal Flow" width="128" height="128" loading="lazy"></span><div><span class="role">UX Content Designer Ssr.</span> <span class="org">· Telecom / Personal Flow</span><p class="desc" data-i18n="cv.e2">Diseño de contenido para los flujos de compra y las pasarelas de pago del segmento Prepago en la app Mi Personal Flow. Participación en la definición de la voz y tono y de los lineamientos de contenido del Design System.</p></div></li>
-          <li><span class="yr">2022 — 2023</span><span class="cv-logos"><img src="img/logo-educacionit.webp" alt="EducaciónIT" width="128" height="128" loading="lazy"></span><div><span class="role">UX Writer &amp; Researcher Jr.</span> <span class="org">· EducaciónIT</span><p class="desc" data-i18n="cv.e3">Investigación de usuarios y diseño de contenidos para plataformas educativas.</p></div></li>
-          <li><span class="yr">2017 — 2022</span><span class="cv-logos"><img src="img/logo-santa-catalina.webp" alt="Instituto Santa Catalina" width="128" height="128" loading="lazy"></span><div><span class="role" data-i18n="cv.r4">Docente de Lengua y Literatura y Teorías de la Comunicación</span> <span class="org">· Instituto Santa Catalina</span><p class="desc" data-i18n="cv.e4">Planificación y dictado de programas educativos, desarrollo de proyectos institucionales y coordinación de grupos.</p></div></li>
+          <li><span class="yr">2024 — 2026</span><span class="cv-logos"><img data-i18n-alt="alt.home.02" src="img/logo-itti.webp" alt="ITTI" width="128" height="128" loading="lazy"></span><div><span data-i18n-html="home.23" class="role">UX Content Designer Sr.</span> <span data-i18n-html="home.24" class="org">· ITTI / ueno bank / Grupo Vázquez</span><p class="desc" data-i18n="cv.e1">Estrategia de contenido y arquitectura de información para la tribu de Growth B2B y B2C. Discovery, investigación y definición de soluciones junto a equipos multidisciplinarios. Diseño de lineamientos y sistemas de contenido escalables para distintas empresas del grupo.</p></div></li>
+          <li><span class="yr">2023 — 2024</span><span class="cv-logos"><img data-i18n-alt="alt.home.03" src="img/logo-personal-flow.webp" alt="Personal Flow" width="128" height="128" loading="lazy"></span><div><span data-i18n-html="home.25" class="role">UX Content Designer Ssr.</span> <span data-i18n-html="home.26" class="org">· Telecom / Personal Flow</span><p class="desc" data-i18n="cv.e2">Diseño de contenido para los flujos de compra y las pasarelas de pago del segmento Prepago en la app Mi Personal Flow. Participación en la definición de la voz y tono y de los lineamientos de contenido del Design System.</p></div></li>
+          <li><span class="yr">2022 — 2023</span><span class="cv-logos"><img data-i18n-alt="alt.home.04" src="img/logo-educacionit.webp" alt="EducaciónIT" width="128" height="128" loading="lazy"></span><div><span data-i18n-html="home.27" class="role">UX Writer &amp; Researcher Jr.</span> <span data-i18n-html="home.28" class="org">· EducaciónIT</span><p class="desc" data-i18n="cv.e3">Investigación de usuarios y diseño de contenidos para plataformas educativas.</p></div></li>
+          <li><span class="yr">2017 — 2022</span><span class="cv-logos"><img data-i18n-alt="alt.home.05" src="img/logo-santa-catalina.webp" alt="Instituto Santa Catalina" width="128" height="128" loading="lazy"></span><div><span class="role" data-i18n="cv.r4">Docente de Lengua y Literatura y Teorías de la Comunicación</span> <span data-i18n-html="home.29" class="org">· Instituto Santa Catalina</span><p class="desc" data-i18n="cv.e4">Planificación y dictado de programas educativos, desarrollo de proyectos institucionales y coordinación de grupos.</p></div></li>
         </ul>
       </div>
 
       <div class="cv">
         <h3 data-i18n="cv.edu">Formación</h3>
         <ul class="cv-list">
-          <li><span class="yr">2026</span><div><span class="role">School for Poetic Computation</span> <span class="org">· Tools for Creativity</span></div></li>
-          <li><span class="yr">2024 — 2025</span><div><span class="role">Edison</span><ul class="cv-sub"><li>UX Avanzado: Onboarding</li><li>Gamification en productos o servicios digitales</li><li>Facilitación creativa y estratégica en Diseño</li></ul></div></li>
-          <li><span class="yr">2024</span><div><span class="role">Universidad de Belgrano</span> <span class="org" data-i18n="cv.ub">· Diplomatura universitaria en UX Research</span></div></li>
-          <li><span class="yr">2021 — 2022</span><div><span class="role">Coderhouse</span> <span class="org">· Diseño UX/UI Inicial y Avanzado</span></div></li>
-          <li><span class="yr">2014 — 2021</span><div><span class="role">Universidad de Buenos Aires</span> <span class="org" data-i18n="cv.uba">· Profesorado y Licenciatura en Letras</span></div></li>
+          <li><span class="yr">2026</span><div><span data-i18n-html="home.30" class="role">School for Poetic Computation</span> <span data-i18n-html="home.31" class="org">· Tools for Creativity</span></div></li>
+          <li><span class="yr">2024 — 2025</span><div><span data-i18n-html="home.32" class="role">Edison</span><ul class="cv-sub"><li data-i18n-html="home.33">UX Avanzado: Onboarding</li><li data-i18n-html="home.34">Gamification en productos o servicios digitales</li><li data-i18n-html="home.35">Facilitación creativa y estratégica en Diseño</li></ul></div></li>
+          <li><span class="yr">2024</span><div><span data-i18n-html="home.36" class="role">Universidad de Belgrano</span> <span class="org" data-i18n="cv.ub">· Diplomatura universitaria en UX Research</span></div></li>
+          <li><span class="yr">2021 — 2022</span><div><span data-i18n-html="home.37" class="role">Coderhouse</span> <span data-i18n-html="home.38" class="org">· Diseño UX/UI Inicial y Avanzado</span></div></li>
+          <li><span class="yr">2014 — 2021</span><div><span data-i18n-html="home.39" class="role">Universidad de Buenos Aires</span> <span class="org" data-i18n="cv.uba">· Profesorado y Licenciatura en Letras</span></div></li>
         </ul>
       </div>
 
@@ -228,8 +226,8 @@
         <h3 data-i18n="cv.lang">Idiomas</h3>
         <ul class="cv-list">
           <li><span class="role" data-i18n="cv.es">Español</span><div><span class="lvl" data-i18n="cv.native">Nativo</span></div></li>
-          <li><span class="role" data-i18n="cv.en">Inglés</span><div><span class="lvl">B2</span><div class="desc">Cambridge First Certificate in English (FCE)</div></div></li>
-          <li><span class="role" data-i18n="cv.it">Italiano</span><div><span class="lvl">B2</span><div class="desc">Certificazione Internazionale PLIDA</div></div></li>
+          <li><span class="role" data-i18n="cv.en">Inglés</span><div><span data-i18n-html="home.40" class="lvl">B2</span><div data-i18n-html="home.41" class="desc">Cambridge First Certificate in English (FCE)</div></div></li>
+          <li><span class="role" data-i18n="cv.it">Italiano</span><div><span data-i18n-html="home.42" class="lvl">B2</span><div data-i18n-html="home.43" class="desc">Certificazione Internazionale PLIDA</div></div></li>
         </ul>
       </div>
     </section>
@@ -242,15 +240,15 @@
       <a class="back" href="#proyectos"><span aria-hidden="true">←</span> <span data-i18n="case.back">Volver a proyectos</span></a>
       <div class="hero-split">
         <div>
-          <span class="label">Proyecto 01 · ueno bank · Review de fin de año</span>
-          <h1 class="case-title">De datos financieros a historias de valor</h1>
-          <p class="case-lead">Un resumen anual en el que cada persona pudo conocer más sobre <strong>cómo usó y movió su dinero</strong>.</p>
+          <span data-i18n-html="review.01" class="label">Proyecto 01 · ueno bank · Review de fin de año</span>
+          <h1 data-i18n-html="review.02" class="case-title">De datos financieros a historias de valor</h1>
+          <p data-i18n-html="review.03" class="case-lead">Un resumen anual en el que cada persona pudo conocer más sobre <strong>cómo usó y movió su dinero</strong>.</p>
         </div>
         <dl class="facts">
-          <div><dt>Formato</dt><dd>Historia en la app</dd></div>
-          <div><dt>País</dt><dd>Paraguay</dd></div>
-          <div><dt>Año</dt><dd>2024</dd></div>
-          <div><dt>Mi rol</dt><dd>UX Content Designer</dd></div>
+          <div><dt data-i18n-html="review.04">Formato</dt><dd data-i18n-html="review.05">Historia en la app</dd></div>
+          <div><dt data-i18n-html="review.06">País</dt><dd data-i18n-html="review.07">Paraguay</dd></div>
+          <div><dt data-i18n-html="review.08">Año</dt><dd>2024</dd></div>
+          <div><dt data-i18n-html="review.09">Mi rol</dt><dd data-i18n-html="review.10">UX Content Designer</dd></div>
         </dl>
       </div>
     </div>
@@ -258,134 +256,134 @@
 
   <div class="wrap">
     <div class="numbers">
-      <div><span class="n">+300K</span><span class="l">personas lo vieron</span></div>
-      <div><span class="n">+3.500</span><span class="l">personas lo compartieron</span></div>
-      <div><span class="n">+280</span><span class="l">préstamos otorgados</span></div>
-      <div><span class="n">+400%</span><span class="l">ahorros programados</span></div>
+      <div><span data-i18n-html="review.11" class="n">+300K</span><span data-i18n-html="review.12" class="l">personas lo vieron</span></div>
+      <div><span class="n">+3.500</span><span data-i18n-html="review.13" class="l">personas lo compartieron</span></div>
+      <div><span class="n">+280</span><span data-i18n-html="review.14" class="l">préstamos otorgados</span></div>
+      <div><span class="n">+400%</span><span data-i18n-html="review.15" class="l">ahorros programados</span></div>
     </div>
 
     <div class="case-body">
       <nav class="toc" aria-label="Secciones del caso">
-        <a href="#r-desafio">Desafío</a>
-        <a href="#r-enfoque">Enfoque</a>
-        <a href="#r-decisiones">Decisiones</a>
-        <a href="#r-resultado">Resultado</a>
-        <a href="#r-aprendizajes">Aprendizajes</a>
+        <a data-i18n-html="review.16" href="#r-desafio">Desafío</a>
+        <a data-i18n-html="review.17" href="#r-enfoque">Enfoque</a>
+        <a data-i18n-html="review.18" href="#r-decisiones">Decisiones</a>
+        <a data-i18n-html="review.19" href="#r-resultado">Resultado</a>
+        <a data-i18n-html="review.20" href="#r-aprendizajes">Aprendizajes</a>
       </nav>
 
       <div>
         <section class="chapter split" id="r-desafio">
-          <header class="ch-head"><span class="chapter-k">Desafío</span><h2>Más que números</h2></header>
+          <header class="ch-head"><span data-i18n-html="review.21" class="chapter-k">Desafío</span><h2 data-i18n-html="review.22">Más que números</h2></header>
           <div class="ch-body">
-            <p>En 2024 ueno lanzó una app nueva y un programa de fidelidad que arrancó a todos en el nivel 1, incluso a clientes de años. La Review tenía que mostrar el valor de tener el banco en el bolsillo y <strong>reconocer a quienes llevaban tiempo con nosotros</strong>.</p>
+            <p data-i18n-html="review.23">En 2024 ueno lanzó una app nueva y un programa de fidelidad que arrancó a todos en el nivel 1, incluso a clientes de años. La Review tenía que mostrar el valor de tener el banco en el bolsillo y <strong>reconocer a quienes llevaban tiempo con nosotros</strong>.</p>
             <div class="card-list">
-              <div><span class="k">01</span><span class="t">Datos no obvios</span><span class="d">sobre el vínculo con el banco, no sobre un producto.</span></div>
-              <div><span class="k">02</span><span class="t">Datos con sentido</span><span class="d">cada número dice qué logró la persona.</span></div>
-              <div><span class="k">03</span><span class="t">Historia modular</span><span class="d">para clientes de distintas edades y niveles de uso.</span></div>
+              <div><span class="k">01</span><span data-i18n-html="review.24" class="t">Datos no obvios</span><span data-i18n-html="review.25" class="d">sobre el vínculo con el banco, no sobre un producto.</span></div>
+              <div><span class="k">02</span><span data-i18n-html="review.26" class="t">Datos con sentido</span><span data-i18n-html="review.27" class="d">cada número dice qué logró la persona.</span></div>
+              <div><span class="k">03</span><span data-i18n-html="review.28" class="t">Historia modular</span><span data-i18n-html="review.29" class="d">para clientes de distintas edades y niveles de uso.</span></div>
             </div>
           </div>
         </section>
 
         <section class="chapter split" id="r-enfoque">
-          <header class="ch-head"><span class="chapter-k">Enfoque</span><h2>Diseñar una narrativa</h2></header>
+          <header class="ch-head"><span data-i18n-html="review.30" class="chapter-k">Enfoque</span><h2 data-i18n-html="review.31">Diseñar una narrativa</h2></header>
           <div class="ch-body">
-            <p class="quote">No contar cuánto usaste la app, sino qué conseguiste gracias a ella.</p>
+            <p data-i18n-html="review.32" class="quote">No contar cuánto usaste la app, sino qué conseguiste gracias a ella.</p>
             <div class="swap">
-              <div class="before"><span class="tag">En lugar de</span><p>Pagaste servicios x veces por la app.</p></div>
-              <div class="after"><span class="tag">Contamos</span><p>Ahorraste x horas de fila pagando tus servicios desde la app.</p></div>
+              <div class="before"><span data-i18n-html="review.33" class="tag">En lugar de</span><p data-i18n-html="review.34">Pagaste servicios x veces por la app.</p></div>
+              <div class="after"><span data-i18n-html="review.35" class="tag">Contamos</span><p data-i18n-html="review.36">Ahorraste x horas de fila pagando tus servicios desde la app.</p></div>
             </div>
-            <p>Un recorrido de 9 pasos con <strong>una versión para cada persona</strong>: cada paso validaba una regla (por ejemplo: ¿pagó servicios?) y tenía un mensaje para quien la cumplía y otro para quien no. Trabajamos content first: cada pantalla se pensó primero solo con texto y datos.</p>
+            <p data-i18n-html="review.37">Un recorrido de 9 pasos con <strong>una versión para cada persona</strong>: cada paso validaba una regla (por ejemplo: ¿pagó servicios?) y tenía un mensaje para quien la cumplía y otro para quien no. Trabajamos content first: cada pantalla se pensó primero solo con texto y datos.</p>
           </div>
         </section>
 
         <section class="chapter split" id="r-decisiones">
-          <header class="ch-head"><span class="chapter-k">Decisiones</span><h2>Cinco decisiones de contenido</h2></header>
+          <header class="ch-head"><span data-i18n-html="review.38" class="chapter-k">Decisiones</span><h2 data-i18n-html="review.39">Cinco decisiones de contenido</h2></header>
           <div class="ch-body">
-            <p>El tono fue el de una charla con un amigo con el que te viste todo el año.</p>
+            <p data-i18n-html="review.40">El tono fue el de una charla con un amigo con el que te viste todo el año.</p>
           </div>
 
           <div class="decisions">
             <div class="dec">
               <div class="dec-text">
-                <h3><span class="k">01</span>Saludar en guaraní</h3>
-                <p>“¡Mba'éichapa, Yanina!” Los usuarios pedían más guaraní en la app y el tono festivo nos dio margen para jugar con eso.</p>
+                <h3 data-i18n-html="review.41"><span class="k">01</span>Saludar en guaraní</h3>
+                <p data-i18n-html="review.42">“¡Mba'éichapa, Yanina!” Los usuarios pedían más guaraní en la app y el tono festivo nos dio margen para jugar con eso.</p>
               </div>
-              <figure class="dec-fig"><div class="frame"><img class="zoomable" src="img/review-01-saludo.webp" alt="Wireframes del saludo en guaraní, la antigüedad en días y la bienvenida 2024" loading="lazy" width="1760" height="1316"></div><figcaption>Saludo, antigüedad y bienvenida.</figcaption></figure>
+              <figure class="dec-fig"><div class="frame"><img data-i18n-alt="alt.review.01" class="zoomable" src="img/review-01-saludo.webp" alt="Wireframes del saludo en guaraní, la antigüedad en días y la bienvenida 2024" loading="lazy" width="1760" height="1316"></div><figcaption data-i18n-html="review.43">Saludo, antigüedad y bienvenida.</figcaption></figure>
             </div>
 
             <div class="dec">
               <div class="dec-text">
-                <h3><span class="k">02</span>Gancho, dato, beneficio</h3>
-                <p>Antes de ver el número, la persona ya se reconoce en la escena.</p>
+                <h3 data-i18n-html="review.44"><span class="k">02</span>Gancho, dato, beneficio</h3>
+                <p data-i18n-html="review.45">Antes de ver el número, la persona ya se reconoce en la escena.</p>
                 <div class="swap stack">
-                  <div class="after" style="background:var(--mint)"><span class="tag">Transferencias</span><dl class="gdb"><dt>Gancho</dt><dd>“¿Dividir la cuenta? Tan fácil como compartir un meme.”</dd><dt>Dato</dt><dd>“Enviaste y recibiste dinero más de 1 vez”</dd><dt>Beneficio</dt><dd>“¡Y todas fueron gratis!”</dd></dl></div>
-                  <div class="after" style="background:var(--lilac)"><span class="tag">Servicios</span><dl class="gdb"><dt>Gancho</dt><dd>“Mantuviste tus servicios al día.”</dd><dt>Dato</dt><dd>“Pagaste más de 10 servicios”</dd><dt>Beneficio</dt><dd>“¡Todo desde un solo lugar!”</dd></dl></div>
-                  <div class="after" style="background:var(--sky)"><span class="tag">Reintegros</span><dl class="gdb"><dt>Gancho</dt><dd>“¡Estiraste tu dinero al máximo!”</dd><dt>Dato</dt><dd>“Ganaste más de Gs. 1.200 con nuestros reintegros.”</dd><dt>Beneficio</dt><dd>“Tus promos más elegidas”: el ranking de comercios donde más recuperó</dd></dl></div>
+                  <div class="after" style="background:var(--mint)"><span data-i18n-html="review.46" class="tag">Transferencias</span><dl class="gdb"><dt data-i18n-html="review.47">Gancho</dt><dd data-i18n-html="review.48">“¿Dividir la cuenta? Tan fácil como compartir un meme.”</dd><dt data-i18n-html="review.49">Dato</dt><dd data-i18n-html="review.50">“Enviaste y recibiste dinero más de 1 vez”</dd><dt data-i18n-html="review.51">Beneficio</dt><dd data-i18n-html="review.52">“¡Y todas fueron gratis!”</dd></dl></div>
+                  <div class="after" style="background:var(--lilac)"><span data-i18n-html="review.53" class="tag">Servicios</span><dl class="gdb"><dt data-i18n-html="review.54">Gancho</dt><dd data-i18n-html="review.55">“Mantuviste tus servicios al día.”</dd><dt data-i18n-html="review.56">Dato</dt><dd data-i18n-html="review.57">“Pagaste más de 10 servicios”</dd><dt data-i18n-html="review.58">Beneficio</dt><dd data-i18n-html="review.59">“¡Todo desde un solo lugar!”</dd></dl></div>
+                  <div class="after" style="background:var(--sky)"><span data-i18n-html="review.60" class="tag">Reintegros</span><dl class="gdb"><dt data-i18n-html="review.61">Gancho</dt><dd data-i18n-html="review.62">“¡Estiraste tu dinero al máximo!”</dd><dt data-i18n-html="review.63">Dato</dt><dd data-i18n-html="review.64">“Ganaste más de Gs. 1.200 con nuestros reintegros.”</dd><dt data-i18n-html="review.65">Beneficio</dt><dd data-i18n-html="review.66">“Tus promos más elegidas”: el ranking de comercios donde más recuperó</dd></dl></div>
                 </div>
               </div>
               <div class="dec-fig fig-pair even v-center">
-                <figure><div class="frame"><img class="zoomable" src="img/review-02-transferencias.webp" alt="Wireframes de transferencias, con y sin uso" loading="lazy" width="1200" height="1316"></div><figcaption>Transferencias.</figcaption></figure>
-                <figure><div class="frame"><img class="zoomable" src="img/review-03-reintegros.webp" alt="Wireframes de reintegros: dato y ranking de promos" loading="lazy" width="1200" height="1316"></div><figcaption>Reintegros.</figcaption></figure>
+                <figure><div class="frame"><img data-i18n-alt="alt.review.02" class="zoomable" src="img/review-02-transferencias.webp" alt="Wireframes de transferencias, con y sin uso" loading="lazy" width="1200" height="1316"></div><figcaption data-i18n-html="review.67">Transferencias.</figcaption></figure>
+                <figure><div class="frame"><img data-i18n-alt="alt.review.03" class="zoomable" src="img/review-03-reintegros.webp" alt="Wireframes de reintegros: dato y ranking de promos" loading="lazy" width="1200" height="1316"></div><figcaption data-i18n-html="review.68">Reintegros.</figcaption></figure>
               </div>
             </div>
 
             <div class="dec">
               <div class="dec-text">
-                <h3><span class="k">03</span>Contar también cuando no hay datos</h3>
-                <p>Si la persona no usaba un producto, el paso se convertía en una invitación.</p>
+                <h3 data-i18n-html="review.69"><span class="k">03</span>Contar también cuando no hay datos</h3>
+                <p data-i18n-html="review.70">Si la persona no usaba un producto, el paso se convertía en una invitación.</p>
                 <div class="swap stack">
-                  <div class="after" style="background:var(--mint)"><span class="tag">¿Pagó servicios? Sí</span><p>“Ahorraste más de 30 horas por pagar tus servicios desde la app.”</p></div>
-                  <div class="after" style="background:var(--sky)"><span class="tag">¿Pagó servicios? No</span><p>“El tiempo no se puede comprar, pero sabemos cómo podés aprovecharlo…”</p></div>
+                  <div class="after" style="background:var(--mint)"><span data-i18n-html="review.71" class="tag">¿Pagó servicios? Sí</span><p data-i18n-html="review.72">“Ahorraste más de 30 horas por pagar tus servicios desde la app.”</p></div>
+                  <div class="after" style="background:var(--sky)"><span data-i18n-html="review.73" class="tag">¿Pagó servicios? No</span><p data-i18n-html="review.74">“El tiempo no se puede comprar, pero sabemos cómo podés aprovecharlo…”</p></div>
                 </div>
-                <p>Junto al equipo de Research, usamos <strong>sesgos cognitivos</strong> para presentar cada feature. Por ejemplo, la norma social: “Unite a los más de 350.000 clientes que pagan sus servicios con ueno”.</p>
+                <p data-i18n-html="review.75">Junto al equipo de Research, usamos <strong>sesgos cognitivos</strong> para presentar cada feature. Por ejemplo, la norma social: “Unite a los más de 350.000 clientes que pagan sus servicios con ueno”.</p>
               </div>
-              <figure class="dec-fig"><div class="frame"><img class="zoomable" src="img/review-04-servicios.webp" alt="Wireframes de servicios: quien pagó y quien no" loading="lazy" width="1760" height="1316"></div><figcaption>Dos caminos para el mismo paso.</figcaption></figure>
+              <figure class="dec-fig"><div class="frame"><img data-i18n-alt="alt.review.04" class="zoomable" src="img/review-04-servicios.webp" alt="Wireframes de servicios: quien pagó y quien no" loading="lazy" width="1760" height="1316"></div><figcaption data-i18n-html="review.76">Dos caminos para el mismo paso.</figcaption></figure>
             </div>
 
             <div class="dec">
               <div class="dec-text">
-                <h3><span class="k">04</span>Un personaje para cada forma de pagar</h3>
-                <p>Coleccionista de QRs, Ninja del débito o Gurú del crédito, según el medio de pago más usado. Cada personaje tenía un superpoder, un amuleto (un producto del banco) y una debilidad real.</p>
+                <h3 data-i18n-html="review.77"><span class="k">04</span>Un personaje para cada forma de pagar</h3>
+                <p data-i18n-html="review.78">Coleccionista de QRs, Ninja del débito o Gurú del crédito, según el medio de pago más usado. Cada personaje tenía un superpoder, un amuleto (un producto del banco) y una debilidad real.</p>
               </div>
-              <figure class="dec-fig"><div class="frame"><img class="zoomable" src="img/review-05-personajes-baja.webp" alt="Wireframes de los 3 personajes: Coleccionista de QRs, Ninja del débito y Gurú del crédito" loading="lazy" width="1760" height="1316"></div><figcaption>Los tres personajes, uno por medio de pago.</figcaption></figure>
+              <figure class="dec-fig"><div class="frame"><img data-i18n-alt="alt.review.05" class="zoomable" src="img/review-05-personajes-baja.webp" alt="Wireframes de los 3 personajes: Coleccionista de QRs, Ninja del débito y Gurú del crédito" loading="lazy" width="1760" height="1316"></div><figcaption data-i18n-html="review.79">Los tres personajes, uno por medio de pago.</figcaption></figure>
             </div>
 
             <div class="dec">
               <div class="dec-text">
-                <h3><span class="k">05</span>Lo más fuerte, casi al final</h3>
-                <p>Los reintegros, el dato más impactante, iban antes del cierre. Para el paso de fidelidad usamos un chiste que ya circulaba en redes: preguntar en qué nivel estaba cada uno.</p>
-                <figure class="meme"><div class="frame"><img class="zoomable" src="img/review-meme-niveles.webp" alt="Meme que circulaba en redes sobre los niveles de ueno+" loading="lazy" width="442" height="467"></div><figcaption>El meme que ya circulaba.</figcaption></figure>
+                <h3 data-i18n-html="review.80"><span class="k">05</span>Lo más fuerte, casi al final</h3>
+                <p data-i18n-html="review.81">Los reintegros, el dato más impactante, iban antes del cierre. Para el paso de fidelidad usamos un chiste que ya circulaba en redes: preguntar en qué nivel estaba cada uno.</p>
+                <figure class="meme"><div class="frame"><img data-i18n-alt="alt.review.06" class="zoomable" src="img/review-meme-niveles.webp" alt="Meme que circulaba en redes sobre los niveles de ueno+" loading="lazy" width="442" height="467"></div><figcaption data-i18n-html="review.82">El meme que ya circulaba.</figcaption></figure>
               </div>
-              <figure class="dec-fig"><div class="frame"><img class="zoomable" src="img/review-06-uenoplus.webp" alt="Wireframes de ueno+: el chiste de los niveles" loading="lazy" width="1760" height="1316"></div><figcaption>ueno+ y la pregunta por el nivel.</figcaption></figure>
+              <figure class="dec-fig"><div class="frame"><img data-i18n-alt="alt.review.07" class="zoomable" src="img/review-06-uenoplus.webp" alt="Wireframes de ueno+: el chiste de los niveles" loading="lazy" width="1760" height="1316"></div><figcaption data-i18n-html="review.83">ueno+ y la pregunta por el nivel.</figcaption></figure>
             </div>
           </div>
         </section>
 
         <section class="chapter split" id="r-resultado">
-          <header class="ch-head"><span class="chapter-k">Resultado</span><h2>La experiencia final</h2></header>
+          <header class="ch-head"><span data-i18n-html="review.84" class="chapter-k">Resultado</span><h2 data-i18n-html="review.85">La experiencia final</h2></header>
           <div class="ch-body">
-            <p>Con la narrativa cerrada, el equipo de Design ops armó la capa visual.</p>
+            <p data-i18n-html="review.86">Con la narrativa cerrada, el equipo de Design ops armó la capa visual.</p>
           </div>
           <div class="final-show solo">
             <figure class="phone-fig">
               <div class="phone"><video id="review-video" src="img/review-experiencia.mp4" poster="img/review-video-poster.webp" muted loop playsinline controls preload="none" width="600" height="1300" aria-label="Recorrido completo de la Review en la app"></video></div>
-              <figcaption>La Review completa.</figcaption>
+              <figcaption data-i18n-html="review.87">La Review completa.</figcaption>
             </figure>
           </div>
         </section>
 
         <section class="chapter split" id="r-aprendizajes">
-          <header class="ch-head"><span class="chapter-k">Aprendizajes</span><h2>Los datos informan, las historias conectan</h2></header>
+          <header class="ch-head"><span data-i18n-html="review.88" class="chapter-k">Aprendizajes</span><h2 data-i18n-html="review.89">Los datos informan, las historias conectan</h2></header>
           <div class="ch-body">
             <ul class="bullets">
-              <li><strong>Mostrar, no decir.</strong> “Ya hace 400 días construís tu historia en ueno” dice más que cualquier “gracias por elegirnos”.</li>
-              <li><strong>El no uso también se diseña.</strong> Un paso vacío puede ser una invitación.</li>
-              <li><strong>El lenguaje de los usuarios es materia prima.</strong> El guaraní y el chiste de los niveles acercaron la marca a su forma de hablar.</li>
+              <li data-i18n-html="review.90"><strong>Mostrar, no decir.</strong> “Ya hace 400 días construís tu historia en ueno” dice más que cualquier “gracias por elegirnos”.</li>
+              <li data-i18n-html="review.91"><strong>El no uso también se diseña.</strong> Un paso vacío puede ser una invitación.</li>
+              <li data-i18n-html="review.92"><strong>El lenguaje de los usuarios es materia prima.</strong> El guaraní y el chiste de los niveles acercaron la marca a su forma de hablar.</li>
             </ul>
             <dl class="team">
-              <div><dt>UX Content Designer</dt><dd>María Eugenia Skrt</dd></div>
-              <div><dt>Product Designer</dt><dd>Luciano Fabre</dd></div>
-              <div><dt>Product Manager</dt><dd>Matías Abas</dd></div>
+              <div><dt data-i18n-html="review.93">UX Content Designer</dt><dd data-i18n-html="review.94">María Eugenia Skrt</dd></div>
+              <div><dt data-i18n-html="review.95">Product Designer</dt><dd data-i18n-html="review.96">Luciano Fabre</dd></div>
+              <div><dt data-i18n-html="review.97">Product Manager</dt><dd data-i18n-html="review.98">Matías Abas</dd></div>
             </dl>
           </div>
         </section>
@@ -393,7 +391,7 @@
     </div>
 
     <a class="next-case" href="#caso-empresas">
-      <div><span class="label">Siguiente · Proyecto 02</span><h2>Potenciar el acceso a la banca empresas</h2></div>
+      <div><span data-i18n-html="review.99" class="label">Siguiente · Proyecto 02</span><h2 data-i18n-html="review.100">Potenciar el acceso a la banca empresas</h2></div>
       <span class="arrow-big" aria-hidden="true">→</span>
     </a>
   </div>
@@ -406,15 +404,15 @@
       <a class="back" href="#proyectos"><span aria-hidden="true">←</span> <span data-i18n="case.back">Volver a proyectos</span></a>
       <div class="hero-split">
         <div>
-          <span class="label">Proyecto 03 · ueno bank · ueno+</span>
-          <h1 class="case-title">Programa de lealtad: diseñando confianza</h1>
-          <p class="case-lead">Cambiaron las reglas del programa de fidelidad y unas <strong>200.000 personas</strong> iban a bajar de nivel y tener menos beneficios. Diseñamos la comunicación para que no se viviera como una pérdida.</p>
+          <span data-i18n-html="lealtad.01" class="label">Proyecto 03 · ueno bank · ueno+</span>
+          <h1 data-i18n-html="lealtad.02" class="case-title">Programa de lealtad: diseñando confianza</h1>
+          <p data-i18n-html="lealtad.03" class="case-lead">Cambiaron las reglas del programa de fidelidad y unas <strong>200.000 personas</strong> iban a bajar de nivel y tener menos beneficios. Diseñamos la comunicación para que no se viviera como una pérdida.</p>
         </div>
         <dl class="facts">
-          <div><dt>Formato</dt><dd>Correo y piezas publicitarias</dd></div>
-          <div><dt>País</dt><dd>Paraguay</dd></div>
-          <div><dt>Año</dt><dd>2025</dd></div>
-          <div><dt>Mi rol</dt><dd>UX Content Designer</dd></div>
+          <div><dt data-i18n-html="lealtad.04">Formato</dt><dd data-i18n-html="lealtad.05">Correo y piezas publicitarias</dd></div>
+          <div><dt data-i18n-html="lealtad.06">País</dt><dd data-i18n-html="lealtad.07">Paraguay</dd></div>
+          <div><dt data-i18n-html="lealtad.08">Año</dt><dd>2025</dd></div>
+          <div><dt data-i18n-html="lealtad.09">Mi rol</dt><dd data-i18n-html="lealtad.10">UX Content Designer</dd></div>
         </dl>
       </div>
     </div>
@@ -424,94 +422,94 @@
 
     <div class="case-body">
       <nav class="toc" aria-label="Secciones del caso">
-        <a href="#l-desafio">Desafío</a>
-        <a href="#l-enfoque">Enfoque</a>
-        <a href="#l-decisiones">Decisiones</a>
-        <a href="#l-resultado">Resultado</a>
-        <a href="#l-aprendizajes">Aprendizajes</a>
+        <a data-i18n-html="lealtad.11" href="#l-desafio">Desafío</a>
+        <a data-i18n-html="lealtad.12" href="#l-enfoque">Enfoque</a>
+        <a data-i18n-html="lealtad.13" href="#l-decisiones">Decisiones</a>
+        <a data-i18n-html="lealtad.14" href="#l-resultado">Resultado</a>
+        <a data-i18n-html="lealtad.15" href="#l-aprendizajes">Aprendizajes</a>
       </nav>
 
       <div>
         <section class="chapter split" id="l-desafio">
-          <header class="ch-head"><span class="chapter-k">Desafío</span><h2>Bajar de nivel sin sentir que se pierde</h2></header>
+          <header class="ch-head"><span data-i18n-html="lealtad.16" class="chapter-k">Desafío</span><h2 data-i18n-html="lealtad.17">Bajar de nivel sin sentir que se pierde</h2></header>
           <div class="ch-body">
-            <p>En ueno+ cada acción con el banco sumaba <strong>upys</strong>, y a más nivel, más reintegro: hasta 40% en el nivel 5. En marzo de 2025 cambiaron las reglas y había muy pocos días para comunicarlo.</p>
-            <p class="quote">El cambio no se podía evitar. Lo que sí podíamos diseñar era cómo se iba a vivir.</p>
+            <p data-i18n-html="lealtad.18">En ueno+ cada acción con el banco sumaba <strong>upys</strong>, y a más nivel, más reintegro: hasta 40% en el nivel 5. En marzo de 2025 cambiaron las reglas y había muy pocos días para comunicarlo.</p>
+            <p data-i18n-html="lealtad.19" class="quote">El cambio no se podía evitar. Lo que sí podíamos diseñar era cómo se iba a vivir.</p>
           </div>
         </section>
 
         <section class="chapter split" id="l-enfoque">
-          <header class="ch-head"><span class="chapter-k">Enfoque</span><h2>Escuchar antes de escribir</h2></header>
+          <header class="ch-head"><span data-i18n-html="lealtad.20" class="chapter-k">Enfoque</span><h2 data-i18n-html="lealtad.21">Escuchar antes de escribir</h2></header>
           <div class="ch-body">
-            <p><strong>Subrayado de guerrilla.</strong> En 3 sesiones remotas, personas que usaban ueno+ marcaron en <span class="hl-g">verde</span> lo que les generaba confianza o interés, y en <span class="hl-r">rojo</span> lo que les generaba duda o desconfianza. Probamos el correo y la pieza de reglas juntos, para que la comunicación fuera coherente.</p>
+            <p data-i18n-html="lealtad.22"><strong>Subrayado de guerrilla.</strong> En 3 sesiones remotas, personas que usaban ueno+ marcaron en <span class="hl-g">verde</span> lo que les generaba confianza o interés, y en <span class="hl-r">rojo</span> lo que les generaba duda o desconfianza. Probamos el correo y la pieza de reglas juntos, para que la comunicación fuera coherente.</p>
             <div class="table-wrap"><table>
-              <thead><tr><th>Qué marcaron</th><th>Lo que dijeron</th></tr></thead>
+              <thead><tr><th data-i18n-html="lealtad.23">Qué marcaron</th><th data-i18n-html="lealtad.24">Lo que dijeron</th></tr></thead>
               <tbody>
-                <tr><td>El tono del correo generaba ansiedad.</td><td><strong>“¿Actualizamos? Uhh, van a cambiar algo.”</strong></td></tr>
-                <tr><td>“Pagar con crédito” se leía como una gran pérdida.</td><td><strong>“Me da un choque porque veo que paso de 150 upys a 1 upy.”</strong></td></tr>
+                <tr><td data-i18n-html="lealtad.25">El tono del correo generaba ansiedad.</td><td><strong data-i18n-html="lealtad.26">“¿Actualizamos? Uhh, van a cambiar algo.”</strong></td></tr>
+                <tr><td data-i18n-html="lealtad.27">“Pagar con crédito” se leía como una gran pérdida.</td><td><strong data-i18n-html="lealtad.28">“Me da un choque porque veo que paso de 150 upys a 1 upy.”</strong></td></tr>
               </tbody>
             </table></div>
-            <figure><div class="frame"><img class="zoomable" src="img/lealtad-02-correos-subrayados.webp" alt="El correo subrayado por cada participante: verde para emociones positivas, rojo para negativas" loading="lazy" width="2000" height="1481"></div><figcaption>El correo, subrayado por cada participante.</figcaption></figure>
+            <figure><div class="frame"><img data-i18n-alt="alt.lealtad.01" class="zoomable" src="img/lealtad-02-correos-subrayados.webp" alt="El correo subrayado por cada participante: verde para emociones positivas, rojo para negativas" loading="lazy" width="2000" height="1481"></div><figcaption data-i18n-html="lealtad.29">El correo, subrayado por cada participante.</figcaption></figure>
           </div>
         </section>
 
         <section class="chapter split" id="l-decisiones">
-          <header class="ch-head"><span class="chapter-k">Decisiones</span><h2>Rediseñar donde dolía</h2></header>
+          <header class="ch-head"><span data-i18n-html="lealtad.30" class="chapter-k">Decisiones</span><h2 data-i18n-html="lealtad.31">Rediseñar donde dolía</h2></header>
           <div class="ch-body">
-            <p class="quote">No esconder el cambio, sino mostrar primero lo que la persona podía hacer para seguir subiendo de nivel.</p>
+            <p data-i18n-html="lealtad.32" class="quote">No esconder el cambio, sino mostrar primero lo que la persona podía hacer para seguir subiendo de nivel.</p>
           </div>
 
           <div class="decisions">
             <div class="dec">
               <div class="dec-text">
-                <h3><span class="k">01</span>Moderar el tono para informar sin esconder</h3>
-                <p>“Más acciones, más beneficios” prometía de más: subía la expectativa y, al leer los cambios, el contraste se sentía mucho más fuerte. Pusimos el foco en la renovación y en lo que la persona gana.</p>
+                <h3 data-i18n-html="lealtad.33"><span class="k">01</span>Moderar el tono para informar sin esconder</h3>
+                <p data-i18n-html="lealtad.34">“Más acciones, más beneficios” prometía de más: subía la expectativa y, al leer los cambios, el contraste se sentía mucho más fuerte. Pusimos el foco en la renovación y en lo que la persona gana.</p>
                 <div class="swap stack">
-                  <div class="before"><span class="tag">Antes</span><p>Más acciones, más beneficios para vos.</p></div>
-                  <div class="after"><span class="tag">Después</span><p>Novedades en ueno+. ¡A partir de marzo el programa se renueva!</p></div>
+                  <div class="before"><span data-i18n-html="lealtad.35" class="tag">Antes</span><p data-i18n-html="lealtad.36">Más acciones, más beneficios para vos.</p></div>
+                  <div class="after"><span data-i18n-html="lealtad.37" class="tag">Después</span><p data-i18n-html="lealtad.38">Novedades en ueno+. ¡A partir de marzo el programa se renueva!</p></div>
                 </div>
               </div>
-              <figure class="dec-fig"><div class="frame"><img class="zoomable" src="img/lealtad-04-correo-antes-despues.webp" alt="El correo antes y después de los cambios" loading="lazy" width="1401" height="1180"></div><figcaption>El correo, antes y después.</figcaption></figure>
+              <figure class="dec-fig"><div class="frame"><img data-i18n-alt="alt.lealtad.02" class="zoomable" src="img/lealtad-04-correo-antes-despues.webp" alt="El correo antes y después de los cambios" loading="lazy" width="1401" height="1180"></div><figcaption data-i18n-html="lealtad.39">El correo, antes y después.</figcaption></figure>
             </div>
 
             <div class="dec">
               <div class="dec-text">
-                <h3><span class="k">02</span>Jerarquizar la regla, no el número suelto</h3>
-                <p>Al lado de los 150 upys de antes, “1 upy” solo se leía como una caída. Le dimos el mismo peso al número y a su base: “1 upy por cada Gs. 5.000”.</p>
+                <h3 data-i18n-html="lealtad.40"><span class="k">02</span>Jerarquizar la regla, no el número suelto</h3>
+                <p data-i18n-html="lealtad.41">Al lado de los 150 upys de antes, “1 upy” solo se leía como una caída. Le dimos el mismo peso al número y a su base: “1 upy por cada Gs. 5.000”.</p>
               </div>
-              <figure class="dec-fig"><div class="frame"><img class="zoomable" src="img/lealtad-05-credito-antes-despues.webp" alt="La pieza de pago con crédito antes y después" loading="lazy" width="1584" height="750"></div><figcaption>De “1 upy” a “1 upy por cada Gs. 5.000”.</figcaption></figure>
+              <figure class="dec-fig"><div class="frame"><img data-i18n-alt="alt.lealtad.03" class="zoomable" src="img/lealtad-05-credito-antes-despues.webp" alt="La pieza de pago con crédito antes y después" loading="lazy" width="1584" height="750"></div><figcaption data-i18n-html="lealtad.42">De “1 upy” a “1 upy por cada Gs. 5.000”.</figcaption></figure>
             </div>
 
             <div class="dec">
               <div class="dec-text">
-                <h3><span class="k">03</span>Enseñar con ejemplos</h3>
-                <p>En lugar de explicar la regla, mostramos cuánto sumaba cada compra: Gs. 200.000 en 3 cuotas, 340 upys. Cierre de la pieza: “¡Pagar en cuotas conviene!”</p>
+                <h3 data-i18n-html="lealtad.43"><span class="k">03</span>Enseñar con ejemplos</h3>
+                <p data-i18n-html="lealtad.44">En lugar de explicar la regla, mostramos cuánto sumaba cada compra: Gs. 200.000 en 3 cuotas, 340 upys. Cierre de la pieza: “¡Pagar en cuotas conviene!”</p>
               </div>
-              <figure class="dec-fig dec-narrow"><div class="frame"><img class="zoomable" src="img/lealtad-06-ejemplos.webp" alt="La pieza con ejemplos de cuánto suma cada compra" loading="lazy" width="583" height="621"></div><figcaption>La pieza con ejemplos.</figcaption></figure>
+              <figure class="dec-fig dec-narrow"><div class="frame"><img data-i18n-alt="alt.lealtad.04" class="zoomable" src="img/lealtad-06-ejemplos.webp" alt="La pieza con ejemplos de cuánto suma cada compra" loading="lazy" width="583" height="621"></div><figcaption data-i18n-html="lealtad.45">La pieza con ejemplos.</figcaption></figure>
             </div>
           </div>
         </section>
 
         <section class="chapter split" id="l-resultado">
-          <header class="ch-head"><span class="chapter-k">Resultado</span><h2>Los usuarios se explicaban entre ellos</h2></header>
+          <header class="ch-head"><span data-i18n-html="lealtad.46" class="chapter-k">Resultado</span><h2 data-i18n-html="lealtad.47">Los usuarios se explicaban entre ellos</h2></header>
           <div class="ch-body">
-            <p>Después del envío seguimos escuchando redes y contactos a Experiencia, y cada duda se convirtió en un ajuste. A diferencia de otros cambios de reglas que afectaron a los usuarios, la reacción no fue negativa: el impacto se mantuvo bajo control y, cuando alguien publicaba un dato equivocado, <strong>otros usuarios le respondían con la regla correcta</strong>, de forma orgánica.</p>
-            <figure><div class="frame"><img class="zoomable" src="img/lealtad-07-redes.webp" alt="Conversación en X: un usuario publica un dato equivocado y otros le responden con la regla correcta" loading="lazy" width="1888" height="1194"></div><figcaption>Conversación real en X. Nombres anonimizados.</figcaption></figure>
+            <p data-i18n-html="lealtad.48">Después del envío seguimos escuchando redes y contactos a Experiencia, y cada duda se convirtió en un ajuste. A diferencia de otros cambios de reglas que afectaron a los usuarios, la reacción no fue negativa: el impacto se mantuvo bajo control y, cuando alguien publicaba un dato equivocado, <strong>otros usuarios le respondían con la regla correcta</strong>, de forma orgánica.</p>
+            <figure><div class="frame"><img data-i18n-alt="alt.lealtad.05" class="zoomable" src="img/lealtad-07-redes.webp" alt="Conversación en X: un usuario publica un dato equivocado y otros le responden con la regla correcta" loading="lazy" width="1888" height="1194"></div><figcaption data-i18n-html="lealtad.49">Conversación real en X. Nombres anonimizados.</figcaption></figure>
           </div>
         </section>
 
         <section class="chapter split" id="l-aprendizajes">
-          <header class="ch-head"><span class="chapter-k">Aprendizajes</span><h2>Las reglas claras conservan la amistad</h2></header>
+          <header class="ch-head"><span data-i18n-html="lealtad.50" class="chapter-k">Aprendizajes</span><h2 data-i18n-html="lealtad.51">Las reglas claras conservan la amistad</h2></header>
           <div class="ch-body">
             <ul class="bullets">
-              <li><strong>Una mala noticia no se esconde, se diseña.</strong> Entender qué era lo que más dolía del mensaje nos ayudó a suavizar la sensación de pérdida.</li>
-              <li><strong>Pocas personas pueden decir mucho.</strong> Con 3 sesiones aparecieron las dos frases que había que cambiar.</li>
-              <li><strong>El envío no es el final.</strong> Escuchar después del lanzamiento permitió iterar a tiempo.</li>
+              <li data-i18n-html="lealtad.52"><strong>Una mala noticia no se esconde, se diseña.</strong> Entender qué era lo que más dolía del mensaje nos ayudó a suavizar la sensación de pérdida.</li>
+              <li data-i18n-html="lealtad.53"><strong>Pocas personas pueden decir mucho.</strong> Con 3 sesiones aparecieron las dos frases que había que cambiar.</li>
+              <li data-i18n-html="lealtad.54"><strong>El envío no es el final.</strong> Escuchar después del lanzamiento permitió iterar a tiempo.</li>
             </ul>
             <dl class="team">
-              <div><dt>UX Content Designer</dt><dd>María Eugenia Skrt</dd></div>
-              <div><dt>Product Designer</dt><dd>Agustina Sánchez</dd></div>
-              <div><dt>Product Manager</dt><dd>Agostina Camera Pedraza</dd></div>
+              <div><dt data-i18n-html="lealtad.55">UX Content Designer</dt><dd data-i18n-html="lealtad.56">María Eugenia Skrt</dd></div>
+              <div><dt data-i18n-html="lealtad.57">Product Designer</dt><dd data-i18n-html="lealtad.58">Agustina Sánchez</dd></div>
+              <div><dt data-i18n-html="lealtad.59">Product Manager</dt><dd data-i18n-html="lealtad.60">Agostina Camera Pedraza</dd></div>
             </dl>
           </div>
         </section>
@@ -519,7 +517,7 @@
     </div>
 
     <a class="next-case" href="#caso-unid">
-      <div><span class="label">Siguiente · Proyecto 04</span><h2>Una puerta, diferentes industrias</h2></div>
+      <div><span data-i18n-html="lealtad.61" class="label">Siguiente · Proyecto 04</span><h2 data-i18n-html="lealtad.62">Una puerta, diferentes industrias</h2></div>
       <span class="arrow-big" aria-hidden="true">→</span>
     </a>
   </div>
@@ -532,15 +530,15 @@
       <a class="back" href="#proyectos"><span aria-hidden="true">←</span> <span data-i18n="case.back">Volver a proyectos</span></a>
       <div class="hero-split">
         <div>
-          <span class="label">Proyecto 04 · Grupo Vázquez · unid</span>
-          <h1 class="case-title">Una puerta, diferentes industrias</h1>
-          <p class="case-lead">unid fue el sistema de identidad unificada de Grupo Vázquez: <strong>un solo registro y una sola contraseña</strong> para entrar a apps de finanzas, delivery, viajes, entretenimiento y más.</p>
+          <span data-i18n-html="unid.01" class="label">Proyecto 04 · Grupo Vázquez · unid</span>
+          <h1 data-i18n-html="unid.02" class="case-title">Una puerta, diferentes industrias</h1>
+          <p data-i18n-html="unid.03" class="case-lead">unid fue el sistema de identidad unificada de Grupo Vázquez: <strong>un solo registro y una sola contraseña</strong> para entrar a apps de finanzas, delivery, viajes, entretenimiento y más.</p>
         </div>
         <dl class="facts">
-          <div><dt>Formato</dt><dd>Flujos de registro y autenticación en app y web</dd></div>
-          <div><dt>País</dt><dd>Paraguay</dd></div>
-          <div><dt>Año</dt><dd>2026</dd></div>
-          <div><dt>Mi rol</dt><dd>UX Content Designer</dd></div>
+          <div><dt data-i18n-html="unid.04">Formato</dt><dd data-i18n-html="unid.05">Flujos de registro y autenticación en app y web</dd></div>
+          <div><dt data-i18n-html="unid.06">País</dt><dd data-i18n-html="unid.07">Paraguay</dd></div>
+          <div><dt data-i18n-html="unid.08">Año</dt><dd>2026</dd></div>
+          <div><dt data-i18n-html="unid.09">Mi rol</dt><dd data-i18n-html="unid.10">UX Content Designer</dd></div>
         </dl>
       </div>
     </div>
@@ -548,112 +546,112 @@
 
   <div class="wrap">
     <div class="numbers">
-      <div><span class="n">+2M</span><span class="l">de usuarios migrados a unid</span></div>
-      <div><span class="n">90%</span><span class="l">de adopción en solo 6 meses</span></div>
-      <div><span class="n">×3</span><span class="l">vinculaciones por día después de iterar el contenido</span></div>
-      <div><span class="n">17,6k</span><span class="l">personas entraron con unid a los shows de Shakira en Asunción</span></div>
+      <div><span data-i18n-html="unid.11" class="n">+2M</span><span data-i18n-html="unid.12" class="l">de usuarios migrados a unid</span></div>
+      <div><span class="n">90%</span><span data-i18n-html="unid.13" class="l">de adopción en solo 6 meses</span></div>
+      <div><span class="n">×3</span><span data-i18n-html="unid.14" class="l">vinculaciones por día después de iterar el contenido</span></div>
+      <div><span data-i18n-html="unid.15" class="n">17,6k</span><span data-i18n-html="unid.16" class="l">personas entraron con unid a los shows de Shakira en Asunción</span></div>
     </div>
 
     <div class="case-body">
       <nav class="toc" aria-label="Secciones del caso">
-        <a href="#u-desafio">Desafío</a>
-        <a href="#u-enfoque">Enfoque</a>
-        <a href="#u-decisiones">Decisiones</a>
-        <a href="#u-resultado">Resultado</a>
-        <a href="#u-aprendizajes">Aprendizajes</a>
+        <a data-i18n-html="unid.17" href="#u-desafio">Desafío</a>
+        <a data-i18n-html="unid.18" href="#u-enfoque">Enfoque</a>
+        <a data-i18n-html="unid.19" href="#u-decisiones">Decisiones</a>
+        <a data-i18n-html="unid.20" href="#u-resultado">Resultado</a>
+        <a data-i18n-html="unid.21" href="#u-aprendizajes">Aprendizajes</a>
       </nav>
 
       <div>
         <section class="chapter split" id="u-desafio">
-          <header class="ch-head"><span class="chapter-k">Desafío</span><h2>Una sola llave para +25 empresas</h2></header>
+          <header class="ch-head"><span data-i18n-html="unid.22" class="chapter-k">Desafío</span><h2 data-i18n-html="unid.23">Una sola llave para +25 empresas</h2></header>
           <div class="ch-body">
-            <p>El objetivo era conectar las empresas del grupo con <strong>una solución de registro y autenticación única</strong>, que combinara biometría y tecnología OCR y ofreciera niveles de seguridad.</p>
-            <p>Para el negocio, significaba tener <strong>una sola base de usuarios</strong> para mantener. Para las personas, disfrutar de <strong>una experiencia más fluida, segura y personalizada</strong>.</p>
+            <p data-i18n-html="unid.24">El objetivo era conectar las empresas del grupo con <strong>una solución de registro y autenticación única</strong>, que combinara biometría y tecnología OCR y ofreciera niveles de seguridad.</p>
+            <p data-i18n-html="unid.25">Para el negocio, significaba tener <strong>una sola base de usuarios</strong> para mantener. Para las personas, disfrutar de <strong>una experiencia más fluida, segura y personalizada</strong>.</p>
             <div class="card-list">
-              <div><span class="k">01</span><span class="t">Un registro para todas</span><span class="d">cubrir las necesidades de cada empresa sin perder sencillez.</span></div>
-              <div><span class="k">02</span><span class="t">Adopción</span><span class="d">que las personas que ya usaban las apps se pasaran al nuevo sistema.</span></div>
+              <div><span class="k">01</span><span data-i18n-html="unid.26" class="t">Un registro para todas</span><span data-i18n-html="unid.27" class="d">cubrir las necesidades de cada empresa sin perder sencillez.</span></div>
+              <div><span class="k">02</span><span data-i18n-html="unid.28" class="t">Adopción</span><span data-i18n-html="unid.29" class="d">que las personas que ya usaban las apps se pasaran al nuevo sistema.</span></div>
             </div>
           </div>
         </section>
 
         <section class="chapter split" id="u-enfoque">
-          <header class="ch-head"><span class="chapter-k">Enfoque</span><h2>Partir de lo conocido</h2></header>
+          <header class="ch-head"><span data-i18n-html="unid.30" class="chapter-k">Enfoque</span><h2 data-i18n-html="unid.31">Partir de lo conocido</h2></header>
           <div class="ch-body">
-            <p>Primero analizamos los flujos de onboarding de las empresas que íbamos a sumar al login unificado. Con ese mapa, decidimos evolucionar el flujo de registro de ueno bank hacia <strong>un proceso modular</strong>, adaptable a cada empresa. Antes de lanzar, probamos con usuarios cómo nombrar el producto: “Acceso único” fue el concepto con el que más personas se identificaron.</p>
-            <figure><div class="frame"><img class="zoomable" src="img/unid-02-conceptos.webp" alt="Gráfico de conceptos: Acceso único 57%, Cuenta única 19%, Llave de acceso 19%, Usuario único 5%" loading="lazy" width="1040" height="500"></div></figure>
-            <p>También descubrimos que <strong>el 70% de las personas accedería a otras apps con sus datos de ueno bank</strong>. Apoyarnos en una marca conocida fue clave para generar confianza.</p>
-            <p class="quote">“Algo así puede ser súper útil. Me gusta lo novedoso y práctico.”</p>
+            <p data-i18n-html="unid.32">Primero analizamos los flujos de onboarding de las empresas que íbamos a sumar al login unificado. Con ese mapa, decidimos evolucionar el flujo de registro de ueno bank hacia <strong>un proceso modular</strong>, adaptable a cada empresa. Antes de lanzar, probamos con usuarios cómo nombrar el producto: “Acceso único” fue el concepto con el que más personas se identificaron.</p>
+            <figure><div class="frame"><img data-i18n-alt="alt.unid.01" class="zoomable" src="img/unid-02-conceptos.webp" alt="Gráfico de conceptos: Acceso único 57%, Cuenta única 19%, Llave de acceso 19%, Usuario único 5%" loading="lazy" width="1040" height="500"></div></figure>
+            <p data-i18n-html="unid.33">También descubrimos que <strong>el 70% de las personas accedería a otras apps con sus datos de ueno bank</strong>. Apoyarnos en una marca conocida fue clave para generar confianza.</p>
+            <p data-i18n-html="unid.34" class="quote">“Algo así puede ser súper útil. Me gusta lo novedoso y práctico.”</p>
           </div>
         </section>
 
         <section class="chapter split" id="u-decisiones">
-          <header class="ch-head"><span class="chapter-k">Decisiones</span><h2>Un flujo, muchas puertas</h2></header>
+          <header class="ch-head"><span data-i18n-html="unid.35" class="chapter-k">Decisiones</span><h2 data-i18n-html="unid.36">Un flujo, muchas puertas</h2></header>
           <div class="ch-body">
-            <p>Sumamos algunas features de valor para los usuarios, para que el onboarding y el inicio de sesión fueran <strong>menos friccionantes</strong>.</p>
+            <p data-i18n-html="unid.37">Sumamos algunas features de valor para los usuarios, para que el onboarding y el inicio de sesión fueran <strong>menos friccionantes</strong>.</p>
           </div>
 
           <div class="decisions">
             <div class="dec">
               <div class="dec-text">
-                <h3><span class="k">01</span>Lograr la adopción con el tono adecuado</h3>
-                <p>Para que el proyecto funcionara, los clientes del banco tenían que adoptar unid. Probamos una primera experiencia de 5 stories animadas, centradas en los beneficios, pero la adopción no llegó al ritmo esperado. Iteramos a <strong>1 pantalla estática</strong> que anticipaba el paso a paso y ponía la acción al principio.</p>
+                <h3 data-i18n-html="unid.38"><span class="k">01</span>Lograr la adopción con el tono adecuado</h3>
+                <p data-i18n-html="unid.39">Para que el proyecto funcionara, los clientes del banco tenían que adoptar unid. Probamos una primera experiencia de 5 stories animadas, centradas en los beneficios, pero la adopción no llegó al ritmo esperado. Iteramos a <strong>1 pantalla estática</strong> que anticipaba el paso a paso y ponía la acción al principio.</p>
                 <div class="swap stack">
-                  <div class="after"><span class="tag">Lo que aprendimos</span><p>Para asuntos relacionados con accesos y contraseñas, un tono más serio e instructivo funcionaba mucho mejor que uno más inspiracional enfocado en el beneficio.</p></div>
+                  <div class="after"><span data-i18n-html="unid.40" class="tag">Lo que aprendimos</span><p data-i18n-html="unid.41">Para asuntos relacionados con accesos y contraseñas, un tono más serio e instructivo funcionaba mucho mejor que uno más inspiracional enfocado en el beneficio.</p></div>
                 </div>
               </div>
-              <figure class="dec-fig"><div class="frame"><img class="zoomable" src="img/unid-06-iteracion.webp" alt="Comparación entre la propuesta inicial en stories y la iteración en una pantalla" loading="lazy" width="1240" height="1170"></div><figcaption>Propuesta inicial e iteración.</figcaption></figure>
+              <figure class="dec-fig"><div class="frame"><img data-i18n-alt="alt.unid.02" class="zoomable" src="img/unid-06-iteracion.webp" alt="Comparación entre la propuesta inicial en stories y la iteración en una pantalla" loading="lazy" width="1240" height="1170"></div><figcaption data-i18n-html="unid.42">Propuesta inicial e iteración.</figcaption></figure>
             </div>
 
             <div class="dec">
               <div class="dec-text">
-                <h3><span class="k">02</span>Registro en 2 pasos</h3>
-                <p>Un login para todas las empresas: con el documento y una misma contraseña, la persona ingresaba y se registraba en cualquier app conectada en segundos. Esa rapidez era posible porque todas las empresas compartían <strong>una única base de clientes</strong>.</p>
+                <h3 data-i18n-html="unid.43"><span class="k">02</span>Registro en 2 pasos</h3>
+                <p data-i18n-html="unid.44">Un login para todas las empresas: con el documento y una misma contraseña, la persona ingresaba y se registraba en cualquier app conectada en segundos. Esa rapidez era posible porque todas las empresas compartían <strong>una única base de clientes</strong>.</p>
               </div>
-              <figure class="dec-fig dec-narrow dec-phone"><div class="frame"><img class="zoomable" src="img/unid-03-registro.webp" alt="Pantalla de inicio de sesión de ueno bank con el sello Conectado con unid" loading="lazy" width="350" height="680"></div><figcaption>Inicio de sesión conectado con unid.</figcaption></figure>
+              <figure class="dec-fig dec-narrow dec-phone"><div class="frame"><img data-i18n-alt="alt.unid.03" class="zoomable" src="img/unid-03-registro.webp" alt="Pantalla de inicio de sesión de ueno bank con el sello Conectado con unid" loading="lazy" width="350" height="680"></div><figcaption data-i18n-html="unid.45">Inicio de sesión conectado con unid.</figcaption></figure>
             </div>
 
             <div class="dec">
               <div class="dec-text">
-                <h3><span class="k">03</span>Unificar perfiles sin perder el historial</h3>
-                <p>Para las apps con usuarios activos, diseñamos una vinculación que migraba el historial al nuevo sistema. La ayuda del campo explicaba qué contraseña usar con ejemplos conocidos.</p>
+                <h3 data-i18n-html="unid.46"><span class="k">03</span>Unificar perfiles sin perder el historial</h3>
+                <p data-i18n-html="unid.47">Para las apps con usuarios activos, diseñamos una vinculación que migraba el historial al nuevo sistema. La ayuda del campo explicaba qué contraseña usar con ejemplos conocidos.</p>
                 <div class="swap stack">
-                  <div class="after"><span class="tag">Texto de ayuda</span><p>Es la que usás en las apps conectadas como ueno, APF y más.</p></div>
+                  <div class="after"><span data-i18n-html="unid.48" class="tag">Texto de ayuda</span><p data-i18n-html="unid.49">Es la que usás en las apps conectadas como ueno, APF y más.</p></div>
                 </div>
               </div>
-              <figure class="dec-fig dec-narrow dec-phone"><div class="frame"><img class="zoomable" src="img/unid-04-perfiles.webp" alt="Pantalla para asociar el perfil ingresando la contraseña de unid" loading="lazy" width="340" height="560"></div><figcaption>Asociar el perfil existente.</figcaption></figure>
+              <figure class="dec-fig dec-narrow dec-phone"><div class="frame"><img data-i18n-alt="alt.unid.04" class="zoomable" src="img/unid-04-perfiles.webp" alt="Pantalla para asociar el perfil ingresando la contraseña de unid" loading="lazy" width="340" height="560"></div><figcaption data-i18n-html="unid.50">Asociar el perfil existente.</figcaption></figure>
             </div>
 
             <div class="dec">
               <div class="dec-text">
-                <h3><span class="k">04</span>Sumar a menores de edad</h3>
-                <p>Agregamos un flujo de control parental: madres, padres o tutores aprobaban el registro. La pantalla final decía qué hacer, dónde y qué documentos llevar.</p>
+                <h3 data-i18n-html="unid.51"><span class="k">04</span>Sumar a menores de edad</h3>
+                <p data-i18n-html="unid.52">Agregamos un flujo de control parental: madres, padres o tutores aprobaban el registro. La pantalla final decía qué hacer, dónde y qué documentos llevar.</p>
               </div>
-              <figure class="dec-fig dec-narrow dec-phone"><div class="frame"><img class="zoomable" src="img/unid-05-parental.webp" alt="Pantalla: ¡Último paso! Tu mamá, papá o tutor tiene que autorizarte" loading="lazy" width="345" height="710"></div><figcaption>El último paso para menores.</figcaption></figure>
+              <figure class="dec-fig dec-narrow dec-phone"><div class="frame"><img data-i18n-alt="alt.unid.05" class="zoomable" src="img/unid-05-parental.webp" alt="Pantalla: ¡Último paso! Tu mamá, papá o tutor tiene que autorizarte" loading="lazy" width="345" height="710"></div><figcaption data-i18n-html="unid.53">El último paso para menores.</figcaption></figure>
             </div>
           </div>
         </section>
 
         <section class="chapter split" id="u-resultado">
-          <header class="ch-head"><span class="chapter-k">Resultado</span><h2>Menos filas, más tiempo para disfrutar</h2></header>
+          <header class="ch-head"><span data-i18n-html="unid.54" class="chapter-k">Resultado</span><h2 data-i18n-html="unid.55">Menos filas, más tiempo para disfrutar</h2></header>
           <div class="ch-body">
-            <p>unid se implementó en ueno bank y en las apps de APF, Club Olimpia y Club Cerro Porteño. <strong>En 6 meses, la adopción llegó al 90%.</strong></p>
-            <p>A fin de 2025, G5pro nos convocó para llevar la solución fuera de la pantalla, y llevamos unid a los conciertos de Shakira en Asunción: las personas activaban el beneficio en la app, escaneaban su rostro y entraban por un acceso exclusivo. <strong>17,6k personas</strong> activaron el fast pass y <strong>3k</strong> se sumaron a unid.</p>
-            <figure><div class="frame"><img class="zoomable" src="img/unid-07-fastpass.webp" alt="Pantalla del fast pass para el show, con 17.6k personas que activaron el beneficio y 3k nuevos usuarios" loading="lazy" width="1250" height="820"></div><figcaption>El fast pass en la app de G5pro.</figcaption></figure>
+            <p data-i18n-html="unid.56">unid se implementó en ueno bank y en las apps de APF, Club Olimpia y Club Cerro Porteño. <strong>En 6 meses, la adopción llegó al 90%.</strong></p>
+            <p data-i18n-html="unid.57">A fin de 2025, G5pro nos convocó para llevar la solución fuera de la pantalla, y llevamos unid a los conciertos de Shakira en Asunción: las personas activaban el beneficio en la app, escaneaban su rostro y entraban por un acceso exclusivo. <strong>17,6k personas</strong> activaron el fast pass y <strong>3k</strong> se sumaron a unid.</p>
+            <figure><div class="frame"><img data-i18n-alt="alt.unid.06" class="zoomable" src="img/unid-07-fastpass.webp" alt="Pantalla del fast pass para el show, con 17.6k personas que activaron el beneficio y 3k nuevos usuarios" loading="lazy" width="1250" height="820"></div><figcaption data-i18n-html="unid.58">El fast pass en la app de G5pro.</figcaption></figure>
           </div>
         </section>
 
         <section class="chapter split" id="u-aprendizajes">
-          <header class="ch-head"><span class="chapter-k">Aprendizajes</span><h2>Lo conocido abre la puerta</h2></header>
+          <header class="ch-head"><span data-i18n-html="unid.59" class="chapter-k">Aprendizajes</span><h2 data-i18n-html="unid.60">Lo conocido abre la puerta</h2></header>
           <div class="ch-body">
             <ul class="bullets">
-              <li><strong>Elegir el tono según el tema.</strong> Para accesos y contraseñas, un tono serio e instructivo funcionó mejor que uno inspiracional: pasar de 5 stories a 1 pantalla casi triplicó las vinculaciones diarias.</li>
-              <li><strong>Apoyarse en una marca conocida.</strong> El 70% de las personas accedería a otras apps con sus datos de ueno bank: esa confianza hizo que un sistema nuevo no se sintiera ajeno.</li>
-              <li><strong>Probar el nombre antes de lanzar.</strong> Testear el concepto con usuarios nos dio un nombre que las personas ya entendían.</li>
+              <li data-i18n-html="unid.61"><strong>Elegir el tono según el tema.</strong> Para accesos y contraseñas, un tono serio e instructivo funcionó mejor que uno inspiracional: pasar de 5 stories a 1 pantalla casi triplicó las vinculaciones diarias.</li>
+              <li data-i18n-html="unid.62"><strong>Apoyarse en una marca conocida.</strong> El 70% de las personas accedería a otras apps con sus datos de ueno bank: esa confianza hizo que un sistema nuevo no se sintiera ajeno.</li>
+              <li data-i18n-html="unid.63"><strong>Probar el nombre antes de lanzar.</strong> Testear el concepto con usuarios nos dio un nombre que las personas ya entendían.</li>
             </ul>
             <dl class="team">
-              <div><dt>UX Content</dt><dd>María Eugenia Skrt</dd></div>
-              <div><dt>Product Design</dt><dd>Gustavo Antunez, Malena Sol Vega</dd></div>
-              <div><dt>Product Managers</dt><dd>Eliana Iafolla, David Mazzochi, Cintia Aiassa</dd></div>
+              <div><dt data-i18n-html="unid.64">UX Content</dt><dd data-i18n-html="unid.65">María Eugenia Skrt</dd></div>
+              <div><dt data-i18n-html="unid.66">Product Design</dt><dd data-i18n-html="unid.67">Gustavo Antunez, Malena Sol Vega</dd></div>
+              <div><dt data-i18n-html="unid.68">Product Managers</dt><dd data-i18n-html="unid.69">Eliana Iafolla, David Mazzochi, Cintia Aiassa</dd></div>
             </dl>
           </div>
         </section>
@@ -661,12 +659,12 @@
     </div>
 
     <a class="bh-cta" href="https://www.behance.net/gallery/244440595/unid-Acceso-unico" target="_blank" rel="noopener">
-      <span>Todas las pantallas y el proceso, en Behance.</span>
-      <span class="bh-btn">Leer caso completo en Behance <span aria-hidden="true">↗</span></span>
+      <span data-i18n-html="unid.70">Todas las pantallas y el proceso, en Behance.</span>
+      <span data-i18n-html="unid.71" class="bh-btn">Leer caso completo en Behance <span aria-hidden="true">↗</span></span>
     </a>
 
     <a class="next-case" href="#caso-review">
-      <div><span class="label">Siguiente · Proyecto 01</span><h2>De datos financieros a historias de valor</h2></div>
+      <div><span data-i18n-html="unid.72" class="label">Siguiente · Proyecto 01</span><h2 data-i18n-html="unid.73">De datos financieros a historias de valor</h2></div>
       <span class="arrow-big" aria-hidden="true">→</span>
     </a>
   </div>
@@ -679,15 +677,15 @@
       <a class="back" href="#proyectos"><span aria-hidden="true">←</span> <span data-i18n="case.back">Volver a proyectos</span></a>
       <div class="hero-split">
         <div>
-          <span class="label">Proyecto 02 · ueno empresas · Apertura de cuentas</span>
-          <h1 class="case-title">Potenciar el acceso a la banca empresas</h1>
-          <p class="case-lead">Rediseñamos la apertura de cuentas para empresas en Paraguay para que fuera <strong>ágil, clara y 100% digital</strong>.</p>
+          <span data-i18n-html="empresas.01" class="label">Proyecto 02 · ueno empresas · Apertura de cuentas</span>
+          <h1 data-i18n-html="empresas.02" class="case-title">Potenciar el acceso a la banca empresas</h1>
+          <p data-i18n-html="empresas.03" class="case-lead">Rediseñamos la apertura de cuentas para empresas en Paraguay para que fuera <strong>ágil, clara y 100% digital</strong>.</p>
         </div>
         <dl class="facts">
-          <div><dt>Formato</dt><dd>Flujo web de apertura</dd></div>
-          <div><dt>País</dt><dd>Paraguay</dd></div>
-          <div><dt>Año</dt><dd>2025</dd></div>
-          <div><dt>Mi rol</dt><dd>UX Content Designer</dd></div>
+          <div><dt data-i18n-html="empresas.04">Formato</dt><dd data-i18n-html="empresas.05">Flujo web de apertura</dd></div>
+          <div><dt data-i18n-html="empresas.06">País</dt><dd data-i18n-html="empresas.07">Paraguay</dd></div>
+          <div><dt data-i18n-html="empresas.08">Año</dt><dd>2025</dd></div>
+          <div><dt data-i18n-html="empresas.09">Mi rol</dt><dd data-i18n-html="empresas.10">UX Content Designer</dd></div>
         </dl>
       </div>
     </div>
@@ -695,125 +693,125 @@
 
   <div class="wrap">
     <div class="numbers">
-      <div><span class="n">−91,9%</span><span class="l">de caídas en el flujo</span></div>
-      <div><span class="n">−90%</span><span class="l">en el tiempo de apertura de Unipersonales</span></div>
-      <div><span class="n">+100 h</span><span class="l">operativas ahorradas por trimestre</span></div>
-      <div><span class="n">+20%</span><span class="l">de onboardings en el cuarto trimestre</span></div>
+      <div><span class="n" data-i18n="empresas.n1">−91,9%</span><span data-i18n-html="empresas.11" class="l">de caídas en el flujo</span></div>
+      <div><span class="n">−90%</span><span data-i18n-html="empresas.12" class="l">en el tiempo de apertura de Unipersonales</span></div>
+      <div><span data-i18n-html="empresas.13" class="n">+100 h</span><span data-i18n-html="empresas.14" class="l">operativas ahorradas por trimestre</span></div>
+      <div><span class="n">+20%</span><span data-i18n-html="empresas.15" class="l">de onboardings en el cuarto trimestre</span></div>
     </div>
 
     <div class="case-body">
       <nav class="toc" aria-label="Secciones del caso">
-        <a href="#e-desafio">Desafío</a>
-        <a href="#e-enfoque">Enfoque</a>
-        <a href="#e-decisiones">Decisiones</a>
-        <a href="#e-resultado">Resultado</a>
-        <a href="#e-aprendizajes">Aprendizajes</a>
+        <a data-i18n-html="empresas.16" href="#e-desafio">Desafío</a>
+        <a data-i18n-html="empresas.17" href="#e-enfoque">Enfoque</a>
+        <a data-i18n-html="empresas.18" href="#e-decisiones">Decisiones</a>
+        <a data-i18n-html="empresas.19" href="#e-resultado">Resultado</a>
+        <a data-i18n-html="empresas.20" href="#e-aprendizajes">Aprendizajes</a>
       </nav>
 
       <div>
         <section class="chapter split" id="e-desafio">
-          <header class="ch-head"><span class="chapter-k">Desafío</span><h2>Abrir una cuenta llevaba 10 días: necesitábamos mejorarlo</h2></header>
+          <header class="ch-head"><span data-i18n-html="empresas.21" class="chapter-k">Desafío</span><h2 data-i18n-html="empresas.22">Abrir una cuenta llevaba 10 días: necesitábamos mejorarlo</h2></header>
           <div class="ch-body">
-            <p>Teníamos también otros dolores identificados:</p>
+            <p data-i18n-html="empresas.23">Teníamos también otros dolores identificados:</p>
             <div class="card-list">
-              <div><span class="k">01</span><span class="t">Sin posibilidad de retomar</span><span class="d">no se podía seguir el flujo donde se había dejado.</span></div>
-              <div><span class="k">02</span><span class="t">Validaciones manuales</span><span class="d">que hacían depender todo de otras personas.</span></div>
-              <div><span class="k">03</span><span class="t">Poca información</span><span class="d">para seguir el estado de la solicitud.</span></div>
+              <div><span class="k">01</span><span data-i18n-html="empresas.24" class="t">Sin posibilidad de retomar</span><span data-i18n-html="empresas.25" class="d">no se podía seguir el flujo donde se había dejado.</span></div>
+              <div><span class="k">02</span><span data-i18n-html="empresas.26" class="t">Validaciones manuales</span><span data-i18n-html="empresas.27" class="d">que hacían depender todo de otras personas.</span></div>
+              <div><span class="k">03</span><span data-i18n-html="empresas.28" class="t">Poca información</span><span data-i18n-html="empresas.29" class="d">para seguir el estado de la solicitud.</span></div>
             </div>
           </div>
         </section>
 
         <section class="chapter split" id="e-enfoque">
-          <header class="ch-head"><span class="chapter-k">Enfoque</span><h2>Ordenar la información y escuchar</h2></header>
+          <header class="ch-head"><span data-i18n-html="empresas.30" class="chapter-k">Enfoque</span><h2 data-i18n-html="empresas.31">Ordenar la información y escuchar</h2></header>
           <div class="ch-body">
-            <p>Adaptamos el flujo existente al nuevo Design System <strong>Guazú</strong> para que fuera más fácil de usar, y lo probamos con <strong>personas usuarias</strong>.</p>
+            <p data-i18n-html="empresas.32">Adaptamos el flujo existente al nuevo Design System <strong>Guazú</strong> para que fuera más fácil de usar, y lo probamos con <strong>personas usuarias</strong>.</p>
             <ul class="stat-list">
-              <li><span class="n">90%</span><span class="d">tomó un camino equivocado para entrar a la solicitud de cuenta.</span></li>
-              <li><span class="n">75%</span><span class="d">manifestó dudas sobre dónde obtener la documentación que pedíamos.</span></li>
-              <li><span class="n">80%</span><span class="d">calificó el flujo como “fácil”, pero no pudo avanzar en algún paso.</span></li>
-              <li><span class="n">90%</span><span class="d">no supo cómo seguir con la apertura después de enviar la solicitud.</span></li>
+              <li><span class="n">90%</span><span data-i18n-html="empresas.33" class="d">tomó un camino equivocado para entrar a la solicitud de cuenta.</span></li>
+              <li><span class="n">75%</span><span data-i18n-html="empresas.34" class="d">manifestó dudas sobre dónde obtener la documentación que pedíamos.</span></li>
+              <li><span class="n">80%</span><span data-i18n-html="empresas.35" class="d">calificó el flujo como “fácil”, pero no pudo avanzar en algún paso.</span></li>
+              <li><span class="n">90%</span><span data-i18n-html="empresas.36" class="d">no supo cómo seguir con la apertura después de enviar la solicitud.</span></li>
             </ul>
-            <p class="quote">“Me encantaría que diga en el estado ‘ahora está en tal departamento’, falta que vaya a tal otro…”</p>
+            <p data-i18n-html="empresas.37" class="quote">“Me encantaría que diga en el estado ‘ahora está en tal departamento’, falta que vaya a tal otro…”</p>
           </div>
         </section>
 
         <section class="chapter split" id="e-decisiones">
-          <header class="ch-head"><span class="chapter-k">Decisiones</span><h2>La voz del usuario como disparador</h2></header>
+          <header class="ch-head"><span data-i18n-html="empresas.38" class="chapter-k">Decisiones</span><h2 data-i18n-html="empresas.39">La voz del usuario como disparador</h2></header>
           <div class="ch-body">
-            <p>Procuramos iterar la experiencia para que la persona supiera siempre <strong>en qué paso estaba, qué le faltaba y qué iba a necesitar</strong>.</p>
+            <p data-i18n-html="empresas.40">Procuramos iterar la experiencia para que la persona supiera siempre <strong>en qué paso estaba, qué le faltaba y qué iba a necesitar</strong>.</p>
           </div>
 
           <div class="decisions">
             <div class="dec">
               <div class="dec-text">
-                <h3><span class="k">01</span>Simplificar el primer paso</h3>
-                <p>Modificamos el contenido de los títulos y CTAs en la pantalla de inicio para que el camino fuera menos friccionante.</p>
+                <h3 data-i18n-html="empresas.41"><span class="k">01</span>Simplificar el primer paso</h3>
+                <p data-i18n-html="empresas.42">Modificamos el contenido de los títulos y CTAs en la pantalla de inicio para que el camino fuera menos friccionante.</p>
               </div>
-              <figure class="dec-fig"><div class="frame"><img class="zoomable" src="img/empresas-07-lanzamiento.webp" alt="Pantalla de inicio: Abrí tu cuenta ueno empresas, 100% digital y sin costo de mantenimiento" loading="lazy" width="1220" height="500"></div><figcaption>La nueva pantalla de inicio.</figcaption></figure>
+              <figure class="dec-fig"><div class="frame"><img data-i18n-alt="alt.empresas.01" class="zoomable" src="img/empresas-07-lanzamiento.webp" alt="Pantalla de inicio: Abrí tu cuenta ueno empresas, 100% digital y sin costo de mantenimiento" loading="lazy" width="1220" height="500"></div><figcaption data-i18n-html="empresas.43">La nueva pantalla de inicio.</figcaption></figure>
             </div>
 
             <div class="dec">
               <div class="dec-text">
-                <h3><span class="k">02</span>Anticipar qué documentos se necesitan</h3>
-                <p>Ordenamos la documentación por tipo de empresa (Unipersonal, EAS, SRL y SA), con dónde conseguir cada documento y la opción de descargarla en PDF antes de empezar. <strong>El abandono bajó un 24,5%.</strong></p>
+                <h3 data-i18n-html="empresas.44"><span class="k">02</span>Anticipar qué documentos se necesitan</h3>
+                <p data-i18n-html="empresas.45">Ordenamos la documentación por tipo de empresa (Unipersonal, EAS, SRL y SA), con dónde conseguir cada documento y la opción de descargarla en PDF antes de empezar. <strong>El abandono bajó un 24,5%.</strong></p>
               </div>
-              <figure class="dec-fig dec-narrow dec-phone wide"><div class="frame"><img class="zoomable" src="img/empresas-04-documentos.webp" alt="Pantalla ¿Qué documentos necesito? con pestañas por tipo de empresa" loading="lazy" width="460" height="530"></div><figcaption>¿Qué documentos necesito?</figcaption></figure>
+              <figure class="dec-fig dec-narrow dec-phone wide"><div class="frame"><img data-i18n-alt="alt.empresas.02" class="zoomable" src="img/empresas-04-documentos.webp" alt="Pantalla ¿Qué documentos necesito? con pestañas por tipo de empresa" loading="lazy" width="460" height="530"></div><figcaption data-i18n-html="empresas.46">¿Qué documentos necesito?</figcaption></figure>
             </div>
 
             <div class="dec">
               <div class="dec-text">
-                <h3><span class="k">03</span>Retomar, delegar y firmar a distancia</h3>
-                <p>Sumamos guardado automático del progreso, para seguir más tarde o delegar la carga de documentos. Con la solicitud múltiple, una misma persona puede abrir cuentas para distintas empresas. Y con la firma digital, las Unipersonales no necesitan ir a una sucursal.</p>
+                <h3 data-i18n-html="empresas.47"><span class="k">03</span>Retomar, delegar y firmar a distancia</h3>
+                <p data-i18n-html="empresas.48">Sumamos guardado automático del progreso, para seguir más tarde o delegar la carga de documentos. Con la solicitud múltiple, una misma persona puede abrir cuentas para distintas empresas. Y con la firma digital, las Unipersonales no necesitan ir a una sucursal.</p>
               </div>
-              <figure class="dec-fig"><div class="frame"><img class="zoomable" src="img/empresas-05-multiple.webp" alt="Pantalla de bienvenida con varias solicitudes y sus estados: iniciada, pendiente y aprobada" loading="lazy" width="560" height="390"></div><figcaption>Varias solicitudes, un mismo usuario.</figcaption></figure>
+              <figure class="dec-fig"><div class="frame"><img data-i18n-alt="alt.empresas.03" class="zoomable" src="img/empresas-05-multiple.webp" alt="Pantalla de bienvenida con varias solicitudes y sus estados: iniciada, pendiente y aprobada" loading="lazy" width="560" height="390"></div><figcaption data-i18n-html="empresas.49">Varias solicitudes, un mismo usuario.</figcaption></figure>
             </div>
 
             <div class="dec">
               <div class="dec-text">
-                <h3><span class="k">04</span>Un estado que se entiende</h3>
-                <p>Creamos la instancia “Estado de solicitud” y rediseñamos el componente y los textos de cada requisito. El componente nuevo mejoró un 36%. También sumamos canales oficiales de contacto.</p>
+                <h3 data-i18n-html="empresas.50"><span class="k">04</span>Un estado que se entiende</h3>
+                <p data-i18n-html="empresas.51">Creamos la instancia “Estado de solicitud” y rediseñamos el componente y los textos de cada requisito. El componente nuevo mejoró un 36%. También sumamos canales oficiales de contacto.</p>
                 <div class="swap stack">
-                  <div class="before"><span class="tag">Antes</span><p>En curso</p></div>
-                  <div class="after"><span class="tag">Después</span><p>En revisión</p></div>
+                  <div class="before"><span data-i18n-html="empresas.52" class="tag">Antes</span><p data-i18n-html="empresas.53">En curso</p></div>
+                  <div class="after"><span data-i18n-html="empresas.54" class="tag">Después</span><p data-i18n-html="empresas.55">En revisión</p></div>
                 </div>
               </div>
-              <figure class="dec-fig"><div class="frame"><img class="zoomable" src="img/empresas-03-quickwins.webp" alt="Quick wins sobre la pantalla de estado: componente, textos, nombre del estado y canales de contacto" loading="lazy" width="1320" height="560"></div><figcaption>Quick wins en el estado de la solicitud.</figcaption></figure>
+              <figure class="dec-fig"><div class="frame"><img data-i18n-alt="alt.empresas.04" class="zoomable" src="img/empresas-03-quickwins.webp" alt="Quick wins sobre la pantalla de estado: componente, textos, nombre del estado y canales de contacto" loading="lazy" width="1320" height="560"></div><figcaption data-i18n-html="empresas.56">Quick wins en el estado de la solicitud.</figcaption></figure>
             </div>
 
             <div class="dec">
               <div class="dec-text">
-                <h3><span class="k">05</span>Acompañar también fuera de la pantalla</h3>
-                <p>Sistematizamos los correos a lo largo de toda la solicitud: qué documento falta y cómo actualizarlo, paso a paso. Al final, una encuesta de satisfacción: <strong>4,05 sobre 5</strong>.</p>
+                <h3 data-i18n-html="empresas.57"><span class="k">05</span>Acompañar también fuera de la pantalla</h3>
+                <p data-i18n-html="empresas.58">Sistematizamos los correos a lo largo de toda la solicitud: qué documento falta y cómo actualizarlo, paso a paso. Al final, una encuesta de satisfacción: <strong>4,05 sobre 5</strong>.</p>
               </div>
-              <figure class="dec-fig"><div class="frame"><img class="zoomable" src="img/empresas-06-seguimiento.webp" alt="Correo para actualizar documentos y encuesta de satisfacción" loading="lazy" width="730" height="720"></div><figcaption>Correo informativo y encuesta.</figcaption></figure>
+              <figure class="dec-fig"><div class="frame"><img data-i18n-alt="alt.empresas.05" class="zoomable" src="img/empresas-06-seguimiento.webp" alt="Correo para actualizar documentos y encuesta de satisfacción" loading="lazy" width="730" height="720"></div><figcaption data-i18n-html="empresas.59">Correo informativo y encuesta.</figcaption></figure>
             </div>
           </div>
         </section>
 
         <section class="chapter split" id="e-resultado">
-          <header class="ch-head"><span class="chapter-k">Resultado</span><h2>Lanzamos y medimos</h2></header>
+          <header class="ch-head"><span data-i18n-html="empresas.60" class="chapter-k">Resultado</span><h2 data-i18n-html="empresas.61">Lanzamos y medimos</h2></header>
           <div class="ch-body">
             <ul class="bullets">
-              <li>Las caídas en el flujo bajaron un <strong>91,9%</strong>.</li>
-              <li>Los onboardings crecieron un <strong>20%</strong> en el cuarto trimestre.</li>
-              <li>El tiempo de apertura bajó un <strong>90%</strong> para Unipersonales y un <strong>40%</strong> para Personas Jurídicas.</li>
-              <li>Se automatizó el <strong>90%</strong> de las aperturas de cajas de ahorro.</li>
+              <li data-i18n-html="empresas.62">Las caídas en el flujo bajaron un <strong>91,9%</strong>.</li>
+              <li data-i18n-html="empresas.63">Los onboardings crecieron un <strong>20%</strong> en el cuarto trimestre.</li>
+              <li data-i18n-html="empresas.64">El tiempo de apertura bajó un <strong>90%</strong> para Unipersonales y un <strong>40%</strong> para Personas Jurídicas.</li>
+              <li data-i18n-html="empresas.65">Se automatizó el <strong>90%</strong> de las aperturas de cajas de ahorro.</li>
             </ul>
           </div>
         </section>
 
         <section class="chapter split" id="e-aprendizajes">
-          <header class="ch-head"><span class="chapter-k">Aprendizajes</span><h2>Una palabra también es un quick win</h2></header>
+          <header class="ch-head"><span data-i18n-html="empresas.66" class="chapter-k">Aprendizajes</span><h2 data-i18n-html="empresas.67">Una palabra también es un quick win</h2></header>
           <div class="ch-body">
             <ul class="bullets">
-              <li><strong>Escuchar marca la prioridad.</strong> El testeo de usabilidad nos ayudó a definir las prioridades junto al equipo de producto.</li>
-              <li><strong>Anticipar reduce el abandono.</strong> Saber desde el inicio qué documentos se necesitan evitó idas y vueltas.</li>
-              <li><strong>La experiencia sigue en el correo.</strong> Los correos que acompañan a la persona después del flujo son tan importantes como el flujo mismo.</li>
+              <li data-i18n-html="empresas.68"><strong>Escuchar marca la prioridad.</strong> El testeo de usabilidad nos ayudó a definir las prioridades junto al equipo de producto.</li>
+              <li data-i18n-html="empresas.69"><strong>Anticipar reduce el abandono.</strong> Saber desde el inicio qué documentos se necesitan evitó idas y vueltas.</li>
+              <li data-i18n-html="empresas.70"><strong>La experiencia sigue en el correo.</strong> Los correos que acompañan a la persona después del flujo son tan importantes como el flujo mismo.</li>
             </ul>
             <dl class="team">
-              <div><dt>UX Content</dt><dd>María Eugenia Skrt</dd></div>
-              <div><dt>Product Design</dt><dd>Philip Zavala, Romina Rodriguez</dd></div>
-              <div><dt>Product Managers</dt><dd>Bruno Turtula, Cintia Aiassa</dd></div>
+              <div><dt data-i18n-html="empresas.71">UX Content</dt><dd data-i18n-html="empresas.72">María Eugenia Skrt</dd></div>
+              <div><dt data-i18n-html="empresas.73">Product Design</dt><dd data-i18n-html="empresas.74">Philip Zavala, Romina Rodriguez</dd></div>
+              <div><dt data-i18n-html="empresas.75">Product Managers</dt><dd data-i18n-html="empresas.76">Bruno Turtula, Cintia Aiassa</dd></div>
             </dl>
           </div>
         </section>
@@ -821,12 +819,12 @@
     </div>
 
     <a class="bh-cta" href="https://www.behance.net/gallery/254129845/ueno-empresas-Gestion-digital" target="_blank" rel="noopener">
-      <span>Todas las pantallas y el proceso, en Behance.</span>
-      <span class="bh-btn">Leer caso completo en Behance <span aria-hidden="true">↗</span></span>
+      <span data-i18n-html="empresas.77">Todas las pantallas y el proceso, en Behance.</span>
+      <span data-i18n-html="empresas.78" class="bh-btn">Leer caso completo en Behance <span aria-hidden="true">↗</span></span>
     </a>
 
     <a class="next-case" href="#caso-lealtad">
-      <div><span class="label">Siguiente · Proyecto 03</span><h2>Programa de lealtad: diseñando confianza</h2></div>
+      <div><span data-i18n-html="empresas.79" class="label">Siguiente · Proyecto 03</span><h2 data-i18n-html="empresas.80">Programa de lealtad: diseñando confianza</h2></div>
       <span class="arrow-big" aria-hidden="true">→</span>
     </a>
   </div>
@@ -837,20 +835,21 @@
     <h2 class="h-mono"><span data-i18n="contact.title">¡Charlemos!</span> <svg class="env" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="M3.6 6.6 12 13l8.4-6.4"/></svg></h2>
     <p class="block-lead" data-i18n="contact.lead">¿Tenés un proyecto en mente? Hagámoslo realidad.</p>
     <p class="contact-line">
-      <a href="https://www.linkedin.com/in/maria-eugenia-skrt/" target="_blank" rel="noopener">LinkedIn ↗</a>
-      <a class="cv-dl" href="cv/CV-Maria-Eugenia-Skrt-UX-Content-Designer-ES.pdf" download>Descargar CV <span aria-hidden="true">↓</span></a>
+      <a data-i18n-html="contacto.01" href="https://www.linkedin.com/in/maria-eugenia-skrt/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a data-i18n-html="contacto.02" class="cv-dl" href="cv/CV-Maria-Eugenia-Skrt-UX-Content-Designer-ES.pdf" download>Descargar CV <span aria-hidden="true">↓</span></a>
       <span class="sep" aria-hidden="true">|</span>
-      <span class="mail-pill"><span><span data-i18n="contact.mail">Correo</span>: <span id="mail-val">eugeskrt@gmail.com</span></span>
+      <span class="mail-pill"><span><span data-i18n="contact.mail">Correo</span>: <span data-i18n-html="contacto.03" id="mail-val">eugeskrt@gmail.com</span></span>
       <button type="button" class="copy" id="copy-mail" data-i18n="contact.copy">Copiar</button></span>
     </p>
-    <p class="foot"><span>© 2026 María Eugenia Skrt</span><span><span data-i18n="foot.made">Vibe codeé este portfolio con Claude</span> <span class="heart" aria-hidden="true">♡</span></span></p>
+    <p class="foot"><span data-i18n-html="contacto.04">© 2026 María Eugenia Skrt</span><span><span data-i18n="foot.made">Vibe codeé este portfolio con Claude</span> <span class="heart" aria-hidden="true">♡</span></span></p>
   </div>
 </footer>
 </main>
 
-<div class="lightbox" id="lightbox" hidden><button type="button" class="copy" id="lb-close">Cerrar</button><img alt=""></div>
+<div class="lightbox" id="lightbox" hidden><button data-i18n-html="misc.02" type="button" class="copy" id="lb-close">Cerrar</button><img alt=""></div>
 
 <canvas class="ink" id="ink" aria-hidden="true"></canvas>
-<div class="fcursor tour" id="cur-tour" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M1 1l5.2 13.4 2-5.6 5.6-2z"/></svg><span>Euge</span><em class="say" id="tour-say"></em></div>
+<div class="fcursor tour" id="cur-tour" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M1 1l5.2 13.4 2-5.6 5.6-2z"/></svg><span data-i18n-html="misc.03">Euge</span><em class="say" id="tour-say"></em></div>
 <script src="matter.min.js"></script>
+<script src="i18n-en.js"></script>
 <script src="script.js"></script>
