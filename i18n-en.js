@@ -11,7 +11,7 @@ window.I18N_EN = {
   'hero.f1': 'Glossary', 'hero.f2': 'Writing guide', 'hero.f3': 'Cognitive biases', 'hero.folder': 'content skill',
   'hero.todo': 'To do', 'hero.t1': 'Run workshop', 'hero.t2': 'Analyze A/B test', 'hero.t3': 'Iterate OB step 3',
   'hero.name': 'Hi! I’m Euge',
-  'hero.title': 'I connect ideas, people and words to design products that add up',
+  'hero.title': 'I bring ideas, people, and words together to design products that matter',
   'hero.tidy': 'Tidy up desk',
   'home.01': 'characters',
   'work.title': 'Work',
